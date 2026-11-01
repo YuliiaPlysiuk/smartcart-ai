@@ -1,4 +1,5 @@
 from app.kroger_client import KrogerClient
+from app.product_utils import normalize_product
 
 
 client = KrogerClient()
@@ -46,9 +47,10 @@ products = client.search_products(
 
 print("PRODUCTS")
 
-for product in products.get("data", []):
-    print(
-        product.get("productId"),
-        product.get("description"),
-        product.get("brand")
-    )
+normalized = [
+    normalize_product(p)
+    for p in products.get("data", [])
+]
+
+for product in normalized:
+    print(product)
