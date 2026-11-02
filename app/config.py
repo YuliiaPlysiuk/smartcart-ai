@@ -13,4 +13,3 @@ KROGER_REDIRECT_URI = os.getenv(
     "KROGER_REDIRECT_URI",
     "http://localhost:8000/callback"
 )
-KROGER_CLIENT_SCOPE = os.getenv("KROGER_CLIENT_SCOPE")
