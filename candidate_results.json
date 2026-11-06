@@ -1,0 +1,1920 @@
+[
+  {
+    "requested_item": "whole milk",
+    "retrieval_query": "whole milk",
+    "candidates": [
+      {
+        "product_id": "0001111040101",
+        "upc": "0001111040101",
+        "description": "Kroger\u00ae Vitamin D Whole Milk Gallon",
+        "brand": "Kroger",
+        "categories": [
+          "Dairy"
+        ],
+        "price": 3.19,
+        "size": "1 gal",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 2.89,
+        "review_count": 104,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111040601",
+        "upc": "0001111040601",
+        "description": "Kroger\u00ae Vitamin D Whole Milk Half Gallon",
+        "brand": "Kroger",
+        "categories": [
+          "Dairy"
+        ],
+        "price": 2.29,
+        "size": "1/2 gal",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 2.88,
+        "review_count": 78,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111042850",
+        "upc": "0001111042850",
+        "description": "Simple Truth Organic\u00ae Vitamin D Whole Milk Half Gallon",
+        "brand": "Simple Truth Organic",
+        "categories": [
+          "Natural & Organic",
+          "Dairy"
+        ],
+        "price": 4.39,
+        "size": "1/2 gal",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 3.09,
+        "review_count": 33,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111050274",
+        "upc": "0001111050274",
+        "description": "Kroger\u00ae Vitamin D Whole Milk 16 fl. oz. Bottle",
+        "brand": "Kroger",
+        "categories": [
+          "Dairy"
+        ],
+        "price": 1.79,
+        "size": "1 pt",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 3.46,
+        "review_count": 13,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0009396651300",
+        "upc": "0009396651300",
+        "description": "Organic Valley\u00ae Whole Milk Half Gallon",
+        "brand": "Organic Valley",
+        "categories": [
+          "Dairy",
+          "Natural & Organic"
+        ],
+        "price": 6.29,
+        "size": "64 fl oz",
+        "soldBy": "UNIT",
+        "stock_level": "TEMPORARILY_OUT_OF_STOCK",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 4.74,
+        "review_count": 433,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111042858",
+        "upc": "0001111042858",
+        "description": "Simple Truth Organic\u00ae Vitamin D Whole Milk with DHA Omega-3 Half Gallon",
+        "brand": "Simple Truth Organic",
+        "categories": [
+          "Dairy",
+          "Natural & Organic"
+        ],
+        "price": 4.99,
+        "size": "1/2 gal",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 2.67,
+        "review_count": 21,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          },
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Fish and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Tilapia and its Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Sardine and its Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Anchovy and its Derivatives"
+          }
+        ],
+        "allergens_description": "Contains Anchovy and its Derivatives,Tilapia and its Derivatives,Sardine and its Derivatives,Fish and their derivates,Milk and its derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111050322",
+        "upc": "0001111050322",
+        "description": "Kroger\u00ae Whole Vitamin D Milk Quart",
+        "brand": "Kroger",
+        "categories": [
+          "Dairy"
+        ],
+        "price": 2.79,
+        "size": "1 qt",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 3.6,
+        "review_count": 15,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0074236526445",
+        "upc": "0074236526445",
+        "description": "Horizon Organic Vitamin D Whole Milk - Vitamin D Milk",
+        "brand": "Horizon Organic",
+        "categories": [
+          "Dairy",
+          "Natural & Organic"
+        ],
+        "price": 6.79,
+        "size": "1/2 gal",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 3.78,
+        "review_count": 92,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0009396600998",
+        "upc": "0009396600998",
+        "description": "Organic Valley\u00ae Grassmilk\u00ae Organic Grassfed Whole Milk",
+        "brand": "Organic Valley",
+        "categories": [
+          "Dairy",
+          "Natural & Organic"
+        ],
+        "price": 7.49,
+        "size": "59 fl oz",
+        "soldBy": "UNIT",
+        "stock_level": "TEMPORARILY_OUT_OF_STOCK",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 4.52,
+        "review_count": 716,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111050434",
+        "upc": "0001111050434",
+        "description": "Simple Truth Organic\u00ae Lactose Free Vitamin D Whole Milk Half Gallon",
+        "brand": "Simple Truth Organic",
+        "categories": [
+          "Dairy",
+          "Dairy",
+          "Natural & Organic"
+        ],
+        "price": 4.99,
+        "size": "1/2 gal",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 4,
+        "review_count": 14,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Lactose"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates. Free from Lactose.",
+        "snapEligible": true
+      }
+    ]
+  },
+  {
+    "requested_item": "large eggs",
+    "retrieval_query": "large eggs",
+    "candidates": [
+      {
+        "product_id": "0001111060933",
+        "upc": "0001111060933",
+        "description": "Kroger\u00ae Grade A Large White Eggs",
+        "brand": "Kroger",
+        "categories": [
+          "Breakfast",
+          "Dairy"
+        ],
+        "price": 2.79,
+        "size": "18 ct",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 2.83,
+        "review_count": 166,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Eggs and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Milk and its derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Shellfish and its Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Wheat and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Tree Nuts and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Fish and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Peanuts and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Crustaceans and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Soybean and its Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Molluscs and their derivates"
+          }
+        ],
+        "allergens_description": "Contains Eggs and their derivates. Free from Crustaceans and their derivates,Wheat and Their Derivatives,Fish and their derivates,Molluscs and their derivates,Soybean and its Derivatives,Shellfish and its Derivatives,Milk and its derivates,Tree Nuts and Their Derivatives,Peanuts and their derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111060903",
+        "upc": "0001111060903",
+        "description": "Kroger\u00ae Grade A Large White Eggs",
+        "brand": "Kroger",
+        "categories": [
+          "Dairy",
+          "Breakfast"
+        ],
+        "price": 1.89,
+        "size": "12 ct",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 3.18,
+        "review_count": 55,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Eggs and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Soybean and its Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Tree Nuts and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Milk and its derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Wheat and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Peanuts and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Molluscs and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Crustaceans and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Shellfish and its Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Fish and their derivates"
+          }
+        ],
+        "allergens_description": "Contains Eggs and their derivates. Free from Crustaceans and their derivates,Wheat and Their Derivatives,Fish and their derivates,Molluscs and their derivates,Soybean and its Derivatives,Shellfish and its Derivatives,Milk and its derivates,Tree Nuts and Their Derivatives,Peanuts and their derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111060914",
+        "upc": "0001111060914",
+        "description": "Kroger\u00ae Grade A Large White Eggs",
+        "brand": "Kroger",
+        "categories": [
+          "Dairy",
+          "Breakfast"
+        ],
+        "price": 9.29,
+        "size": "60 ct",
+        "soldBy": "UNIT",
+        "stock_level": "LOW",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 2.64,
+        "review_count": 47,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Eggs and their derivates"
+          }
+        ],
+        "allergens_description": "Contains Eggs and their derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111060904",
+        "upc": "0001111060904",
+        "description": "Kroger\u00ae Grade A Extra Large White Eggs",
+        "brand": "Kroger",
+        "categories": [
+          "Dairy",
+          "Breakfast"
+        ],
+        "price": 2.09,
+        "size": "12 ct",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 2.37,
+        "review_count": 30,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Eggs and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Soybean and its Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Tree Nuts and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Molluscs and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Shellfish and its Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Milk and its derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Peanuts and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Fish and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Crustaceans and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Wheat and Their Derivatives"
+          }
+        ],
+        "allergens_description": "Contains Eggs and their derivates. Free from Wheat and Their Derivatives,Crustaceans and their derivates,Fish and their derivates,Molluscs and their derivates,Soybean and its Derivatives,Shellfish and its Derivatives,Milk and its derivates,Tree Nuts and Their Derivatives,Peanuts and their derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0071514150349",
+        "upc": "0071514150349",
+        "description": "Eggland's Best Classic Large White Eggs",
+        "brand": "Eggland's Best",
+        "categories": [
+          "Breakfast",
+          "Dairy"
+        ],
+        "price": 4.79,
+        "size": "12 ct",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 4.89,
+        "review_count": 2231,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Eggs and their derivates"
+          }
+        ],
+        "allergens_description": "Contains Eggs and their derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111085428",
+        "upc": "0001111085428",
+        "description": "Kroger\u00ae Grade AA Large White Eggs",
+        "brand": "Kroger",
+        "categories": [
+          "Breakfast",
+          "Dairy"
+        ],
+        "price": null,
+        "size": "12 ct",
+        "soldBy": null,
+        "stock_level": null,
+        "fulfillment": {
+          "curbside": false,
+          "delivery": false,
+          "inStore": false,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 2,
+        "review_count": 16,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Eggs and their derivates"
+          }
+        ],
+        "allergens_description": "Contains Eggs and their derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0071514111357",
+        "upc": "0071514111357",
+        "description": "Eggland's Best Classic Large White Eggs, 18 count",
+        "brand": "Eggland's Best",
+        "categories": [
+          "Breakfast",
+          "Dairy"
+        ],
+        "price": 6.79,
+        "size": "18 ct",
+        "soldBy": "UNIT",
+        "stock_level": "TEMPORARILY_OUT_OF_STOCK",
+        "fulfillment": {
+          "curbside": false,
+          "delivery": false,
+          "inStore": false,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 4.9,
+        "review_count": 2223,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Eggs and their derivates"
+          }
+        ],
+        "allergens_description": "Contains Eggs and their derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111079770",
+        "upc": "0001111079770",
+        "description": "Simple Truth\u2122 Natural Cage Free Grade A Large Brown Eggs",
+        "brand": "Simple Truth",
+        "categories": [
+          "Breakfast",
+          "Dairy",
+          "Natural & Organic"
+        ],
+        "price": 3.99,
+        "size": "12 ct / 24 oz",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 3.5,
+        "review_count": 22,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Eggs and their derivates"
+          }
+        ],
+        "allergens_description": "Contains Eggs and their derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111015097",
+        "upc": "0001111015097",
+        "description": "Simple Truth\u00ae Cage Free Grade A Large Brown Eggs",
+        "brand": "Simple Truth",
+        "categories": [
+          "Natural & Organic",
+          "Breakfast",
+          "Dairy"
+        ],
+        "price": 6.79,
+        "size": "24 ct",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 2.67,
+        "review_count": 9,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Eggs and their derivates"
+          }
+        ],
+        "allergens_description": "Contains Eggs and their derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111060906",
+        "upc": "0001111060906",
+        "description": "Kroger\u00ae Grade A Large White Eggs",
+        "brand": "Kroger",
+        "categories": [
+          "Breakfast",
+          "Dairy"
+        ],
+        "price": 1.23,
+        "size": "6 ct",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 2.7,
+        "review_count": 10,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Eggs and their derivates"
+          }
+        ],
+        "allergens_description": "Contains Eggs and their derivates.",
+        "snapEligible": true
+      }
+    ]
+  },
+  {
+    "requested_item": "gluten free bread",
+    "retrieval_query": "gluten free bread",
+    "candidates": [
+      {
+        "product_id": "0001111011685",
+        "upc": "0001111011685",
+        "description": "Kroger\u00ae Gluten Free White Bread",
+        "brand": "Kroger",
+        "categories": [
+          "Natural & Organic",
+          "Bakery"
+        ],
+        "price": 5.99,
+        "size": "18 oz",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Ambient",
+        "refrigerated": false,
+        "average_rating": 3.95,
+        "review_count": 39,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Eggs and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Lactose"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Cereals and Their Derivatives"
+          }
+        ],
+        "allergens_description": "Contains Eggs and their derivates. Free from Cereals and Their Derivatives,Lactose.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111011625",
+        "upc": "0001111011625",
+        "description": "Kroger\u00ae Gluten Free 7 Grain Bread",
+        "brand": "Kroger",
+        "categories": [
+          "Bakery"
+        ],
+        "price": 5.99,
+        "size": "18 oz",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Ambient",
+        "refrigerated": false,
+        "average_rating": 3.36,
+        "review_count": 36,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Eggs and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Cereals and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Lactose"
+          }
+        ],
+        "allergens_description": "Contains Eggs and their derivates. Free from Cereals and Their Derivatives,Lactose.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111012808",
+        "upc": "0001111012808",
+        "description": "Simple Truth\u00ae Gluten Free White Sandwich Bread",
+        "brand": "Simple Truth",
+        "categories": [
+          "Bakery",
+          "Natural & Organic"
+        ],
+        "price": 6.29,
+        "size": "20 oz",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": false,
+          "delivery": false,
+          "inStore": false,
+          "shipToHome": false
+        },
+        "temperature": "Frozen",
+        "refrigerated": false,
+        "average_rating": 3.76,
+        "review_count": 59,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Cereals and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Peanuts and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Milk and its derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Tree Nuts and Their Derivatives"
+          }
+        ],
+        "allergens_description": "Free from Cereals and Their Derivatives,Milk and its derivates,Tree Nuts and Their Derivatives,Peanuts and their derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111012809",
+        "upc": "0001111012809",
+        "description": "Simple Truth\u00ae Gluten Free Honey Oat Sandwich Bread",
+        "brand": "Simple Truth",
+        "categories": [
+          "Natural & Organic",
+          "Bakery"
+        ],
+        "price": 6.29,
+        "size": "20 oz",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": false,
+          "delivery": false,
+          "inStore": false,
+          "shipToHome": false
+        },
+        "temperature": "Frozen",
+        "refrigerated": false,
+        "average_rating": 3.39,
+        "review_count": 54,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Cereals and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Peanuts and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Tree Nuts and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Milk and its derivates"
+          }
+        ],
+        "allergens_description": "Free from Cereals and Their Derivatives,Milk and its derivates,Tree Nuts and Their Derivatives,Peanuts and their derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0007222001018",
+        "upc": "0007222001018",
+        "description": "Franz Gluten Free Sourdough Deli Style Bread",
+        "brand": "Franz",
+        "categories": [
+          "Bakery",
+          "Natural & Organic"
+        ],
+        "price": 6.49,
+        "size": "14 oz",
+        "soldBy": "UNIT",
+        "stock_level": "TEMPORARILY_OUT_OF_STOCK",
+        "fulfillment": {
+          "curbside": false,
+          "delivery": false,
+          "inStore": false,
+          "shipToHome": false
+        },
+        "temperature": "Ambient",
+        "refrigerated": false,
+        "average_rating": 4.02,
+        "review_count": 60,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Eggs and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Milk and its derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Tree Nuts and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Cereals and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Soybean and its Derivatives"
+          }
+        ],
+        "allergens_description": "Free from Eggs and their derivates,Cereals and Their Derivatives,Soybean and its Derivatives,Milk and its derivates,Tree Nuts and Their Derivatives.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0085358400228",
+        "upc": "0085358400228",
+        "description": "Canyon Bakehouse Gluten Free Country White 100% Whole Grain Bread",
+        "brand": "Canyon Bakehouse",
+        "categories": [
+          "Natural & Organic",
+          "Bakery"
+        ],
+        "price": 8.49,
+        "size": "15 oz",
+        "soldBy": "UNIT",
+        "stock_level": null,
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Ambient",
+        "refrigerated": false,
+        "average_rating": 3.92,
+        "review_count": 13,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Wheat and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Eggs and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Cereals and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Tree Nuts and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Soybean and its Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Milk and its derivates"
+          },
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Oats"
+          }
+        ],
+        "allergens_description": "Contains Eggs and their derivates,Oats. Free from Wheat and Their Derivatives,Cereals and Their Derivatives,Soybean and its Derivatives,Milk and its derivates,Tree Nuts and Their Derivatives.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0081075701323",
+        "upc": "0081075701323",
+        "description": "Schar Gluten Free Artisan Baker White Bread",
+        "brand": "Schar",
+        "categories": [
+          "Bakery",
+          "Natural & Organic",
+          "Bakery"
+        ],
+        "price": 6.49,
+        "size": "14.1 oz",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Ambient",
+        "refrigerated": false,
+        "average_rating": 4.31,
+        "review_count": 1249,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Soybean and its Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Wheat and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Eggs and their derivates"
+          },
+          {
+            "levelOfContainmentName": "May contain",
+            "name": "Sesame Seeds and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Cereals and Their Derivatives"
+          }
+        ],
+        "allergens_description": "Contains Soybean and its Derivatives. May contain Sesame Seeds and their derivates. Free from Wheat and Their Derivatives,Eggs and their derivates,Cereals and Their Derivatives.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0085358400229",
+        "upc": "0085358400229",
+        "description": "Canyon Bakehouse Ancient Grain Gluten Free Bread, 100% Whole Grain Sandwich Bread, Fresh, 15 oz",
+        "brand": "Canyon Bakehouse",
+        "categories": [
+          "Natural & Organic",
+          "Bakery"
+        ],
+        "price": 8.49,
+        "size": "15 oz",
+        "soldBy": "UNIT",
+        "stock_level": null,
+        "fulfillment": {
+          "curbside": false,
+          "delivery": false,
+          "inStore": false,
+          "shipToHome": false
+        },
+        "temperature": "Ambient",
+        "refrigerated": false,
+        "average_rating": 3.27,
+        "review_count": 11,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Milk and its derivates"
+          },
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Eggs and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Tree Nuts and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Soybean and its Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Shellfish and its Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Peanuts and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Molluscs and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Sesame Seeds and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Crustaceans and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Wheat and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Fish and their derivates"
+          }
+        ],
+        "allergens_description": "Contains Eggs and their derivates. Free from Wheat and Their Derivatives,Crustaceans and their derivates,Sesame Seeds and their derivates,Fish and their derivates,Molluscs and their derivates,Soybean and its Derivatives,Shellfish and its Derivatives,Milk and its derivates,Tree Nuts and Their Derivatives,Peanuts and their derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0007225001399",
+        "upc": "0007225001399",
+        "description": "Canyon Bakehouse Gluten Free Sourdough-Style Bread, Whole Grain Gluten Free Bread, Fresh,15 oz Loaf",
+        "brand": "Canyon Bakehouse",
+        "categories": [
+          "Bakery",
+          "Natural & Organic"
+        ],
+        "price": 8.49,
+        "size": "15 oz",
+        "soldBy": "UNIT",
+        "stock_level": null,
+        "fulfillment": {
+          "curbside": false,
+          "delivery": false,
+          "inStore": false,
+          "shipToHome": false
+        },
+        "temperature": "Ambient",
+        "refrigerated": false,
+        "average_rating": 4.2,
+        "review_count": 46,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Cereals and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Eggs and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Soybean and its Derivatives"
+          }
+        ],
+        "allergens_description": "Contains Eggs and their derivates. Free from Cereals and Their Derivatives,Soybean and its Derivatives.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0081075701324",
+        "upc": "0081075701324",
+        "description": "Schar Gluten Free Artisan Multigrain Bread",
+        "brand": "Schar",
+        "categories": [
+          "Bakery",
+          "Natural & Organic",
+          "Bakery"
+        ],
+        "price": 6.49,
+        "size": "14.1 oz",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Ambient",
+        "refrigerated": false,
+        "average_rating": 4.32,
+        "review_count": 1159,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Soybean and its Derivatives"
+          },
+          {
+            "levelOfContainmentName": "May contain",
+            "name": "Sesame Seeds and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Wheat and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Eggs and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Cereals and Their Derivatives"
+          }
+        ],
+        "allergens_description": "Contains Soybean and its Derivatives. May contain Sesame Seeds and their derivates. Free from Wheat and Their Derivatives,Eggs and their derivates,Cereals and Their Derivatives.",
+        "snapEligible": true
+      }
+    ]
+  },
+  {
+    "requested_item": "Greek yogurt",
+    "retrieval_query": "Greek yogurt",
+    "candidates": [
+      {
+        "product_id": "0001111010717",
+        "upc": "0001111010717",
+        "description": "Kroger\u00ae Plain Nonfat Greek Yogurt Tub",
+        "brand": "Kroger",
+        "categories": [
+          "Dairy"
+        ],
+        "price": 4.29,
+        "size": "32 oz",
+        "soldBy": "UNIT",
+        "stock_level": "LOW",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 4.46,
+        "review_count": 78,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Cereals and Their Derivatives"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates. Free from Cereals and Their Derivatives.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111010760",
+        "upc": "0001111010760",
+        "description": "Simple Truth Organic\u00ae Plain Nonfat Greek Yogurt Tub",
+        "brand": "Simple Truth Organic",
+        "categories": [
+          "Dairy",
+          "Natural & Organic"
+        ],
+        "price": 4.69,
+        "size": "32 oz",
+        "soldBy": "UNIT",
+        "stock_level": "TEMPORARILY_OUT_OF_STOCK",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 3.64,
+        "review_count": 39,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111050481",
+        "upc": "0001111050481",
+        "description": "Kroger\u00ae Plain Nonfat Greek Yogurt Cup",
+        "brand": "Kroger",
+        "categories": [
+          "Dairy"
+        ],
+        "price": 0.89,
+        "size": "5.3 oz",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 4.5,
+        "review_count": 113,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111013600",
+        "upc": "0001111013600",
+        "description": "Kroger\u00ae Plain Whole Milk Greek Yogurt Cultured Dairy Blend Tub",
+        "brand": "Kroger",
+        "categories": [
+          "Dairy"
+        ],
+        "price": 4.29,
+        "size": "32 oz",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 4.5,
+        "review_count": 112,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Cereals and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates. Free from Cereals and Their Derivatives.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111010716",
+        "upc": "0001111010716",
+        "description": "Kroger\u00ae Vanilla Blended Nonfat Greek Yogurt Tub",
+        "brand": "Kroger",
+        "categories": [
+          "Dairy"
+        ],
+        "price": 4.29,
+        "size": "32 oz",
+        "soldBy": "UNIT",
+        "stock_level": "LOW",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 4.5,
+        "review_count": 108,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Cereals and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates. Free from Cereals and Their Derivatives.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0007835555000",
+        "upc": "0007835555000",
+        "description": "The Greek Gods\u00ae Plain Traditional Greek Style Yogurt Tub",
+        "brand": "The Greek Gods",
+        "categories": [
+          "Dairy"
+        ],
+        "price": 4.79,
+        "size": "24 oz",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 4.12,
+        "review_count": 266,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0007835557010",
+        "upc": "0007835557010",
+        "description": "The Greek Gods\u00ae Honey Vanilla Greek Style Yogurt Tub",
+        "brand": "The Greek Gods",
+        "categories": [
+          "Dairy"
+        ],
+        "price": 4.79,
+        "size": "24 oz",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 4.59,
+        "review_count": 102,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0003663201944",
+        "upc": "0003663201944",
+        "description": "Oikos Triple Zero Vanilla High Protein Nonfat Greek Yogurt Tub",
+        "brand": "Oikos",
+        "categories": [
+          "Dairy"
+        ],
+        "price": 7.49,
+        "size": "32 fl oz",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 4.41,
+        "review_count": 730,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0068954408301",
+        "upc": "0068954408301",
+        "description": "Fage\u00ae Total Plain Nonfat Greek Yogurt Tub",
+        "brand": "Fage",
+        "categories": [
+          "Dairy"
+        ],
+        "price": 7.29,
+        "size": "32 oz",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 5,
+        "review_count": 15,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          },
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Cereals and Their Derivatives"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates. Free from Cereals and Their Derivatives.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0003663201953",
+        "upc": "0003663201953",
+        "description": "Oikos Triple Zero Vanilla High Protein Nonfat Greek Yogurt Cups",
+        "brand": "Oikos",
+        "categories": [
+          "Dairy"
+        ],
+        "price": 5.29,
+        "size": "5.3 oz., 4 pack",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 4.41,
+        "review_count": 729,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          }
+        ],
+        "allergens_description": "Contains Milk and its derivates.",
+        "snapEligible": true
+      }
+    ]
+  },
+  {
+    "requested_item": "bananas",
+    "retrieval_query": "bananas",
+    "candidates": [
+      {
+        "product_id": "0000000004011",
+        "upc": "0000000004011",
+        "description": "Fresh Bunch of Bananas \u2013 5-7 Bananas",
+        "brand": "Fresh Bananas",
+        "categories": [
+          "Produce",
+          "Produce"
+        ],
+        "price": 0.55,
+        "size": "1 lb",
+        "soldBy": "WEIGHT",
+        "stock_level": null,
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Ambient",
+        "refrigerated": false,
+        "average_rating": 2,
+        "review_count": 1657,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Does Not Contain Declaration Obligatory Allergens"
+          }
+        ],
+        "allergens_description": "Free from Does Not Contain Declaration Obligatory Allergens.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0000000094011",
+        "upc": "0000000094011",
+        "description": "Fresh Bunch of Organic Bananas \u2013 5-7 Bananas",
+        "brand": "Fresh Bananas",
+        "categories": [
+          "Natural & Organic",
+          "Produce",
+          "Produce"
+        ],
+        "price": 0.79,
+        "size": "1 lb",
+        "soldBy": "WEIGHT",
+        "stock_level": null,
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Ambient",
+        "refrigerated": false,
+        "average_rating": 2.53,
+        "review_count": 313,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Does Not Contain Declaration Obligatory Allergens"
+          }
+        ],
+        "allergens_description": "Free from Does Not Contain Declaration Obligatory Allergens.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0000000004235",
+        "upc": "0000000004235",
+        "description": "Fresh Plantain - Single",
+        "brand": null,
+        "categories": [
+          "Produce",
+          "International"
+        ],
+        "price": 0.75,
+        "size": "1 ea",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Ambient",
+        "refrigerated": false,
+        "average_rating": 2.4,
+        "review_count": 25,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Undeclared",
+            "name": "Does Not Contain Declaration Obligatory Allergens"
+          }
+        ],
+        "allergens_description": "Undeclared Does Not Contain Declaration Obligatory Allergens.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0008259219415",
+        "upc": "0008259219415",
+        "description": "Naked Boosted Smoothie Strawberry Banana Machine",
+        "brand": "Naked",
+        "categories": [
+          "Produce",
+          "Produce"
+        ],
+        "price": 3.79,
+        "size": "15.2 fl oz",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": false,
+          "delivery": false,
+          "inStore": false,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 3.5,
+        "review_count": 6,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Cereals and Their Derivatives"
+          }
+        ],
+        "allergens_description": "Free from Cereals and Their Derivatives.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111011379",
+        "upc": "0001111011379",
+        "description": "Simple Truth\u00ae Freeze-Dried Bananas",
+        "brand": "Simple Truth",
+        "categories": [
+          "Produce",
+          "Produce"
+        ],
+        "price": 4.99,
+        "size": "1.5 oz",
+        "soldBy": "UNIT",
+        "stock_level": "TEMPORARILY_OUT_OF_STOCK",
+        "fulfillment": {
+          "curbside": false,
+          "delivery": false,
+          "inStore": false,
+          "shipToHome": false
+        },
+        "temperature": "Ambient",
+        "refrigerated": false,
+        "average_rating": 1,
+        "review_count": 1,
+        "allergens": [],
+        "allergens_description": null,
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001111063660",
+        "upc": "0001111063660",
+        "description": "Simple Truth\u00ae Berries and Banana Trail Mix",
+        "brand": "Simple Truth",
+        "categories": [
+          "Produce"
+        ],
+        "price": 8.99,
+        "size": "16 oz",
+        "soldBy": "UNIT",
+        "stock_level": "HIGH",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Ambient",
+        "refrigerated": false,
+        "average_rating": 3.63,
+        "review_count": 8,
+        "allergens": [
+          {
+            "levelOfContainmentName": "May contain",
+            "name": "Soybean and its Derivatives"
+          },
+          {
+            "levelOfContainmentName": "May contain",
+            "name": "Milk and its derivates"
+          },
+          {
+            "levelOfContainmentName": "May contain",
+            "name": "Wheat and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Peanuts and their derivates"
+          },
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Cashew And Cashew Products"
+          },
+          {
+            "levelOfContainmentName": "May contain",
+            "name": "Tree Nuts and Their Derivatives"
+          },
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Almond And Almond Products"
+          },
+          {
+            "levelOfContainmentName": "May contain",
+            "name": "Sesame Seeds and their derivates"
+          }
+        ],
+        "allergens_description": "Contains Cashew And Cashew Products,Almond And Almond Products,Peanuts and their derivates. May contain Sesame Seeds and their derivates,Wheat and Their Derivatives,Soybean and its Derivatives,Milk and its derivates,Tree Nuts and Their Derivatives.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0008259219464",
+        "upc": "0008259219464",
+        "description": "Naked Boosted Smoothie Strawberry Banana Machine",
+        "brand": "Naked",
+        "categories": [
+          "Produce",
+          "Produce"
+        ],
+        "price": 8.99,
+        "size": "64 fl oz",
+        "soldBy": "UNIT",
+        "stock_level": "TEMPORARILY_OUT_OF_STOCK",
+        "fulfillment": {
+          "curbside": false,
+          "delivery": false,
+          "inStore": false,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 0,
+        "review_count": 0,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Cereals and Their Derivatives"
+          }
+        ],
+        "allergens_description": "Free from Cereals and Their Derivatives.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0007146402124",
+        "upc": "0007146402124",
+        "description": "BH Protein Plus Dutch Chocolate Banana",
+        "brand": "Bolthouse Farms",
+        "categories": [
+          "Produce"
+        ],
+        "price": 3.79,
+        "size": "15.2 fl oz",
+        "soldBy": "UNIT",
+        "stock_level": "LOW",
+        "fulfillment": {
+          "curbside": true,
+          "delivery": true,
+          "inStore": true,
+          "shipToHome": false
+        },
+        "temperature": "Refrigerated",
+        "refrigerated": true,
+        "average_rating": 3.67,
+        "review_count": 3,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Milk and its derivates"
+          },
+          {
+            "levelOfContainmentName": "Contains",
+            "name": "Soybean and its Derivatives"
+          }
+        ],
+        "allergens_description": "Contains Soybean and its Derivatives,Milk and its derivates.",
+        "snapEligible": true
+      },
+      {
+        "product_id": "0001397100502",
+        "upc": "0001397100502",
+        "description": "Bare\u00ae Baked Crunchy Simply Banana Chips Dried Fruit Snack",
+        "brand": "Bare",
+        "categories": [
+          "Produce"
+        ],
+        "price": 5.79,
+        "size": "2.7 oz",
+        "soldBy": "UNIT",
+        "stock_level": "TEMPORARILY_OUT_OF_STOCK",
+        "fulfillment": {
+          "curbside": false,
+          "delivery": false,
+          "inStore": false,
+          "shipToHome": false
+        },
+        "temperature": "Ambient",
+        "refrigerated": false,
+        "average_rating": 3.4,
+        "review_count": 5,
+        "allergens": [
+          {
+            "levelOfContainmentName": "Free from",
+            "name": "Cereals and Their Derivatives"
+          }
+        ],
+        "allergens_description": "Free from Cereals and Their Derivatives.",
+        "snapEligible": true
+      }
+    ]
+  }
+]
