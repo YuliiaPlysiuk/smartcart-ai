@@ -29,13 +29,13 @@ def main() -> None:
     plan = ShoppingPlan(
         goal="grocery shopping",
         items=[
-            ShoppingItem(name="milk"),
-            ShoppingItem(name="eggs"),
-            ShoppingItem(name="bread"),
+        ShoppingItem(name="milk", source="explicit"),
+        #ShoppingItem(name="eggs", source="explicit"),
+        #ShoppingItem(name="bread", source="explicit"),
         ],
     )
 
-    for result in retrieve_candidates(plan, kroger, location_id, limit_per_item=10):
+    for result in retrieve_candidates(plan, kroger, location_id, limit_per_item=50):
         print(f"\n{result.requested_item.upper()} — {len(result.candidates)} candidates")
         print(f"Search query: {result.retrieval_query}")
         for i, product in enumerate(result.candidates, 1):

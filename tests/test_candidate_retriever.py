@@ -37,7 +37,7 @@ def test_retrieval_normalizes_and_deduplicates():
         ]
     })
     result = retrieve_item_candidates(
-        ShoppingItem(name="milk"), kroger, "12345678", limit=10
+        ShoppingItem(name="milk", source="explicit"), kroger, "12345678", limit=10
     )
 
     assert result.requested_item == "milk"
@@ -54,7 +54,7 @@ def test_retrieval_keeps_separate_pools_per_item():
     })
     plan = ShoppingPlan(
         goal="shopping",
-        items=[ShoppingItem(name="milk"), ShoppingItem(name="eggs")],
+        items=[ShoppingItem(name="milk", source="explicit"), ShoppingItem(name="eggs", source="explicit")],
     )
     results = retrieve_candidates(plan, kroger, "12345678")
 
@@ -67,14 +67,14 @@ def test_retrieval_keeps_separate_pools_per_item():
 def test_empty_search_returns_empty_candidate_set():
     kroger = FakeKroger({})
     result = retrieve_item_candidates(
-        ShoppingItem(name="bread"), kroger, "12345678"
+        ShoppingItem(name="bread", source="explicit"), kroger, "12345678"
     )
     assert result.candidates == []
 
 
 def test_search_queries_are_not_used_in_name_only_baseline():
     kroger = FakeKroger({"milk": []})
-    item = ShoppingItem(name="milk", search_queries=["whole milk", "dairy milk"])
+    item = ShoppingItem(name="milk", source="explicit", search_queries=["whole milk", "dairy milk"])
     retrieve_item_candidates(item, kroger, "12345678")
     assert [call[0] for call in kroger.calls] == ["milk"]
 
@@ -83,12 +83,12 @@ def test_search_queries_are_not_used_in_name_only_baseline():
 def test_invalid_limit_is_rejected(limit):
     with pytest.raises(ValueError):
         retrieve_item_candidates(
-            ShoppingItem(name="milk"), FakeKroger({}), "12345678", limit
+            ShoppingItem(name="milk", source="explicit"), FakeKroger({}), "12345678", limit
         )
 
 
 def test_blank_location_is_rejected():
     with pytest.raises(ValueError):
         retrieve_item_candidates(
-            ShoppingItem(name="milk"), FakeKroger({}), " "
+            ShoppingItem(name="milk", source="explicit"), FakeKroger({}), " "
         )
