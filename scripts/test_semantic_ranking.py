@@ -21,8 +21,8 @@ from retrieval.candidate_retriever import retrieve_candidates
 load_dotenv()
 
 LOCATION_ID = os.getenv("KROGER_LOCATION_ID", "01400513")
-RETRIEVAL_LIMIT = 20
-TOP_K = 10
+RETRIEVAL_LIMIT = 50
+TOP_K = 50
 
 
 def main() -> None:
