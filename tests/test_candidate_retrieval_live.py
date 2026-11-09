@@ -10,7 +10,7 @@ import json
 LOCATION_ID = "01400513"
 
 # Maximum number of products per requested item
-LIMIT_PER_ITEM = 10
+LIMIT_PER_ITEM = 50
 
 
 def main():
