@@ -46,7 +46,7 @@ python -m scripts.benchmark_product_search --max-requests 24 --output-prefix ben
 To inspect whether your actual Qwen model emits search queries, use `--mode llm`. This calls the LLM once per request and may yield multiple shopping items:
 
 ```powershell
-python -m scripts.benchmark_product_search --mode llm --max-requests 4 --output-prefix benchmark_llm
+python -m scripts.benchmark_product_search --mode llm --case-ids 7,13 --output-prefix benchmark_llm
 ```
 
 Adjust `--max-requests` for more or fewer requests. Remember that up to 4 Kroger searches are performed for **each** shopping item, so a large run may generate many API calls.
