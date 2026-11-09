@@ -97,6 +97,7 @@ def build_preset_plan(case):
 
 
 def main():
+    load_dotenv()
     parser = argparse.ArgumentParser()
     parser.add_argument("--mode", choices=["preset", "llm"], default="preset")
     parser.add_argument("--max-requests", type=int, default=4)
@@ -111,7 +112,11 @@ def main():
     if not 1 <= args.limit <= 50:
         parser.error("--limit must be 1..50")
 
-    load_dotenv()
+    prefix = Path(args.output_prefix)
+    result_path = prefix.with_name(prefix.name + '_results.json')
+    label_path = prefix.with_name(prefix.name + '_labels.csv')
+    if result_path.exists() or label_path.exists():
+        parser.error('Output already exists. Use a different --output-prefix to preserve the matching labels and results.')
     location_id = args.location_id
     kroger = KrogerClient()
     ranker = SemanticRanker(text_mode="description")
@@ -196,23 +201,15 @@ def main():
                 print(f"    {entry.rank:2}. {entry.score:.3f} "
                       f"{entry.product.get('description')}")
 
-    prefix = Path(args.output_prefix)
-    result_path = prefix.with_name(prefix.name + "_results.json")
-    label_path = prefix.with_name(prefix.name + "_labels.csv")
     result_path.write_text(json.dumps(records, indent=2), encoding="utf-8")
 
-    # Prevent accidentally overwriting existing manual relevance labels.
-    if label_path.exists():
-        print(f"Existing labels preserved at {label_path}. "
-              "Use a different --output-prefix for a fresh run.")
-    else:
-        with label_path.open("w", encoding="utf-8", newline="") as fp:
-            writer = csv.DictWriter(fp, fieldnames=[
-                "case_id", "query", "item_name", "product_id",
-                "description", "relevance",
-            ])
-            writer.writeheader()
-            writer.writerows(label_rows)
+    with label_path.open("w", encoding="utf-8", newline="") as fp:
+        writer = csv.DictWriter(fp, fieldnames=[
+            "case_id", "query", "item_name", "product_id",
+            "description", "relevance",
+        ])
+        writer.writeheader()
+        writer.writerows(label_rows)
 
     print(f"\nSaved {len(records)} candidate pools to {result_path}")
     print(f"Label template: {label_path}")
