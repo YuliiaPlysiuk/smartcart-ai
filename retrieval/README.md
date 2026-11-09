@@ -58,3 +58,56 @@ python -m scripts.score_product_benchmark --results benchmark_full_results.json 
 ```
 
 Scores include nDCG@10, MRR@10 and P@10. The multi-query order is a round-robin merge, **not Kroger's single-query original ranking**. To fairly compare single-query vs multi-query recall, use separately labeled and stored candidate sets from the two approaches.
+
+
+## Controlled Qwen-versus-preset query experiment
+
+After running the preset 24-request benchmark and labeling its products, keep both
+`benchmark_full_results.json` and `benchmark_full_labels.csv` in the project root.
+
+Run a short smoke test first:
+
+```powershell
+python -m scripts.compare_llm_queries --max-requests 3 --output-prefix qwen_smoke
+```
+
+Then the full comparison (Qwen/Ollama and Kroger credentials required):
+
+```powershell
+python -m scripts.compare_llm_queries --max-requests 24 --output-prefix qwen_query_comparison
+```
+
+The comparison **reuses the exact original preset results** rather than making
+fresh baseline API requests. This prevents the baseline from changing between
+runs, although prices or availability may have changed since collection.
+
+To isolate LLM **query-generation** performance, both methods retain the
+same canonical requested item and ranking text. Qwen only supplies its
+`search_queries`. The raw Qwen ShoppingPlan is recorded for analysis.
+If Qwen generates more than one shopping item for a request, the script
+halts for manual review rather than silently choosing one.
+
+Outputs:
+- `qwen_query_comparison_results.json`: each plan, queries, both
+  candidate lists, and both ranking orders.
+- `qwen_query_comparison_labels.csv`: union of baseline and Qwen
+  candidates, with existing relevance labels automatically reused
+  by `case_id + product_id`, and blank rows for newly retrieved products.
+
+**All blanks must be labeled manually** (0/1/2), using the same rubric
+as the original 24-request experiment. For dietary and allergen
+requirements, product titles alone do not guarantee suitability.
+
+Then score:
+
+```powershell
+python -m scripts.score_query_comparison --results qwen_query_comparison_results.json --labels qwen_query_comparison_labels.csv | Tee-Object -FilePath qwen_query_comparison_metrics.txt
+```
+
+The scores compare preset vs Qwen retrieval, with and without description-only
+semantic ranking, against a **shared relevance pool**. The shared ideal DCG
+allows valid per-query nDCG comparisons despite changing candidate sets.
+
+`pooled_recall` is coverage relative to the **union of products retrieved by
+these systems**, not the true total of relevant products in Kroger. Results
+cannot by themselves establish generalization to stores or queries not tested.
