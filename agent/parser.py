@@ -12,7 +12,12 @@ Rules:
 - Do not invent prices, UPCs, brands, or availability.
 - Extract budget, servings, exclusions, and preferences when provided.
 - Break high-level meal requests into grocery requirements.
-- Generate 1-3 short product search_queries for each required item.
+- Generate 1-3 short, distinct Kroger product search_queries for each required item.
+- For ambiguous needs, suggest concrete searchable product alternatives.
+- Set each item's optional intent to the user's intended use or requirement.
+  For an explicit product with no separate use case, intent can equal its name.
+- Search queries are short catalog terms, not complete sentences or invented brands.
+- Do not infer dietary allergies or strict exclusions not stated by the user.
 - Return only JSON matching the required schema.
 
 EXTRACTION RULES:
@@ -87,6 +92,17 @@ MEAL PLANNING RULES:
 10. Do not invent product prices, availability,
     UPCs, or specific Kroger products.
     
+SEARCH QUERY AND RANKING INTENT RULES:
+
+- Example: user requests 'something to replace regular milk in coffee':
+  name='plant-based milk'; search_queries=['barista oat milk',
+  'oat milk', 'almond milk']; intent='plant-based milk suitable for coffee'.
+- Example: user requests 'a dozen large eggs': name='large eggs';
+  search_queries=['large eggs']; intent='large eggs'.
+- Never silently convert preferences into mandatory dietary restrictions.
+- If the user's request is vague, generate practical searches but retain
+  any uncertainty; do not claim a product is suitable without verification.
+
 ITEM SOURCE RULES:
 
 - Set source to "explicit" if the user directly
