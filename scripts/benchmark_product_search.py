@@ -101,6 +101,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--mode", choices=["preset", "llm"], default="preset")
     parser.add_argument("--max-requests", type=int, default=4)
+    parser.add_argument("--case-ids", help="Comma-separated case numbers, e.g. 7,13,19")
     parser.add_argument("--limit", type=int, default=50,
                         help="Maximum unique Kroger products per shopping item (1-50)")
     parser.add_argument("--location-id", default=os.getenv("KROGER_LOCATION_ID", "01400513"))
@@ -111,6 +112,17 @@ def main():
         parser.error(f"--max-requests must be 1..{len(CASES)}")
     if not 1 <= args.limit <= 50:
         parser.error("--limit must be 1..50")
+
+    if args.case_ids:
+        try:
+            chosen = [int(value.strip()) for value in args.case_ids.split(",")]
+        except ValueError:
+            parser.error("--case-ids must be comma-separated integers")
+        if not chosen or len(set(chosen)) != len(chosen) or any(i < 1 or i > len(CASES) for i in chosen):
+            parser.error("--case-ids must be unique numbers from 1 to 24")
+        selected_cases = [(i, CASES[i - 1]) for i in chosen]
+    else:
+        selected_cases = list(enumerate(CASES[:args.max_requests], 1))
 
     prefix = Path(args.output_prefix)
     result_path = prefix.with_name(prefix.name + '_results.json')
@@ -124,7 +136,7 @@ def main():
     records = []
     label_rows = []
 
-    for number, case in enumerate(CASES[:args.max_requests], 1):
+    for number, case in selected_cases:
         category, user_request, *_ = case
         if args.mode == "llm":
             from agent.parser import parse_request
