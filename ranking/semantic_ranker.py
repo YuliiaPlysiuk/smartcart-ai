@@ -26,23 +26,34 @@ class RankedCandidateSet(BaseModel):
     ranked_products: list[RankedProduct] = Field(default_factory=list)
 
 
-def product_to_text(product: dict[str, Any], mode: str = "full") -> str:
+def product_to_text(
+    product: dict[str, Any],
+    mode: str = "full",
+) -> str:
     if mode not in {"full", "description"}:
         raise ValueError("mode must be 'full' or 'description'")
+
     description = str(product.get("description") or "")
+
     if mode == "description":
         return description
+
     parts = [description] if description else []
     if brand := product.get("brand"):
         parts.append(f"Brand: {brand}")
+
     if categories := product.get("categories"):
-        parts.append("Categories: " + ", ".join(map(str, categories)))
+        parts.append(
+            "Categories: " + ", ".join(map(str, categories))
+        )
+
     if size := product.get("size"):
         parts.append(f"Size: {size}")
     return ". ".join(parts)
 
 
 class SemanticRanker:
+    """Load the model once and reuse it for each shopping item."""
     def __init__(
         self,
         model_name: str = DEFAULT_MODEL,
@@ -54,6 +65,7 @@ class SemanticRanker:
         if model is None:
             from sentence_transformers import SentenceTransformer
             model = SentenceTransformer(model_name)
+
         self.model = model
         self.text_mode = text_mode
 
