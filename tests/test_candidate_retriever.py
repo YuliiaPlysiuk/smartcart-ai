@@ -72,11 +72,11 @@ def test_empty_search_returns_empty_candidate_set():
     assert result.candidates == []
 
 
-def test_search_queries_are_not_used_in_name_only_baseline():
-    kroger = FakeKroger({"milk": []})
+def test_search_queries_are_used_in_multi_query_retrieval():
+    kroger = FakeKroger({"milk": [], "whole milk": [], "dairy milk": []})
     item = ShoppingItem(name="milk", source="explicit", search_queries=["whole milk", "dairy milk"])
     retrieve_item_candidates(item, kroger, "12345678")
-    assert [call[0] for call in kroger.calls] == ["milk"]
+    assert [call[0] for call in kroger.calls] == ["milk", "whole milk", "dairy milk"]
 
 
 @pytest.mark.parametrize("limit", [0, 51])
