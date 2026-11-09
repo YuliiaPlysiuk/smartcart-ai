@@ -27,16 +27,28 @@ class RankedCandidateSet(BaseModel):
     ranked_products: list[RankedProduct] = Field(default_factory=list)
 
 
-def product_to_text(product: dict[str, Any]) -> str:
-    """Represent a normalized Kroger product with semantic fields only."""
-    parts = []
+def product_to_text(
+    product: dict[str, Any],
+    mode: str = "full",
+) -> str:
+    if mode not in {"full", "description"}:
+        raise ValueError("mode must be 'full' or 'description'")
 
-    if description := product.get("description"):
-        parts.append(str(description))
+    description = str(product.get("description") or "")
+
+    if mode == "description":
+        return description
+
+    parts = [description] if description else []
+
     if brand := product.get("brand"):
         parts.append(f"Brand: {brand}")
+
     if categories := product.get("categories"):
-        parts.append("Categories: " + ", ".join(map(str, categories)))
+        parts.append(
+            "Categories: " + ", ".join(map(str, categories))
+        )
+
     if size := product.get("size"):
         parts.append(f"Size: {size}")
 
@@ -46,13 +58,21 @@ def product_to_text(product: dict[str, Any]) -> str:
 class SemanticRanker:
     """Load the model once and reuse it for each shopping item."""
 
-    def __init__(self, model_name: str = DEFAULT_MODEL, model=None):
+    def __init__(
+        self,
+        model_name: str = DEFAULT_MODEL,
+        model=None,
+        text_mode: str = "full",
+    ):
+        if text_mode not in {"full", "description"}:
+            raise ValueError("Invalid text_mode")
+
         if model is None:
-            # Import lazily so unit tests using a fake model need no
-            # downloaded transformer weights.
             from sentence_transformers import SentenceTransformer
             model = SentenceTransformer(model_name)
+
         self.model = model
+        self.text_mode = text_mode
 
     def rank_candidates(
         self,
@@ -71,7 +91,8 @@ class SemanticRanker:
             )
 
         texts = [candidate_set.requested_item] + [
-            product_to_text(product) for product in candidates
+            product_to_text(product, mode=self.text_mode)
+            for product in candidates
         ]
 
         embeddings = np.asarray(
