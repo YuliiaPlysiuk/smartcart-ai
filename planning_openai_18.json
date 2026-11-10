@@ -1,0 +1,3492 @@
+[
+  {
+    "case_id": 1,
+    "category": "simple",
+    "user_request": "Buy milk, bread, and eggs.",
+    "plan": {
+      "goal": "Buy milk, bread, and eggs.",
+      "servings": null,
+      "assumed_servings": null,
+      "ingredients_inferred": false,
+      "budget": null,
+      "exclude_items": [],
+      "preferences": [],
+      "items": [
+        {
+          "name": "milk",
+          "quantity": null,
+          "unit": null,
+          "source": "explicit",
+          "search_queries": [
+            "milk"
+          ],
+          "intent": "Requested grocery item; type and size unspecified.",
+          "required_attributes": [],
+          "usage_notes": null
+        },
+        {
+          "name": "bread",
+          "quantity": null,
+          "unit": null,
+          "source": "explicit",
+          "search_queries": [
+            "bread"
+          ],
+          "intent": "Requested grocery item; type and size unspecified.",
+          "required_attributes": [],
+          "usage_notes": null
+        },
+        {
+          "name": "eggs",
+          "quantity": null,
+          "unit": null,
+          "source": "explicit",
+          "search_queries": [
+            "eggs"
+          ],
+          "intent": "Requested grocery item; type and package size unspecified.",
+          "required_attributes": [],
+          "usage_notes": null
+        }
+      ],
+      "context": {
+        "purpose": "Grocery shopping",
+        "adults": null,
+        "children": null,
+        "days": null,
+        "meals_per_day": null,
+        "refrigeration_available": null,
+        "cooking_equipment": [],
+        "notes": []
+      },
+      "meals": [],
+      "assumptions": []
+    },
+    "error": null
+  },
+  {
+    "case_id": 2,
+    "category": "simple",
+    "user_request": "Buy 2 lb strawberries and one dozen large eggs.",
+    "plan": {
+      "goal": "Buy strawberries and large eggs.",
+      "servings": null,
+      "assumed_servings": null,
+      "ingredients_inferred": false,
+      "budget": null,
+      "exclude_items": [],
+      "preferences": [],
+      "items": [
+        {
+          "name": "strawberries",
+          "quantity": 2.0,
+          "unit": "lb",
+          "source": "explicit",
+          "search_queries": [
+            "strawberries"
+          ],
+          "intent": "Purchase 2 lb of strawberries.",
+          "required_attributes": [],
+          "usage_notes": null
+        },
+        {
+          "name": "large eggs",
+          "quantity": 1.0,
+          "unit": "dozen",
+          "source": "explicit",
+          "search_queries": [
+            "large eggs dozen"
+          ],
+          "intent": "Purchase one dozen large eggs.",
+          "required_attributes": [
+            "large"
+          ],
+          "usage_notes": null
+        }
+      ],
+      "context": {
+        "purpose": "Grocery shopping",
+        "adults": null,
+        "children": null,
+        "days": null,
+        "meals_per_day": null,
+        "refrigeration_available": null,
+        "cooking_equipment": [],
+        "notes": []
+      },
+      "meals": [],
+      "assumptions": []
+    },
+    "error": null
+  },
+  {
+    "case_id": 3,
+    "category": "simple",
+    "user_request": "Get unsweetened almond milk and plain Greek yogurt.",
+    "plan": {
+      "goal": "Get unsweetened almond milk and plain Greek yogurt.",
+      "servings": null,
+      "assumed_servings": null,
+      "ingredients_inferred": false,
+      "budget": null,
+      "exclude_items": [],
+      "preferences": [],
+      "items": [
+        {
+          "name": "Unsweetened almond milk",
+          "quantity": null,
+          "unit": null,
+          "source": "explicit",
+          "search_queries": [
+            "unsweetened almond milk"
+          ],
+          "intent": "Almond milk without sweetening.",
+          "required_attributes": [
+            "unsweetened"
+          ],
+          "usage_notes": null
+        },
+        {
+          "name": "Plain Greek yogurt",
+          "quantity": null,
+          "unit": null,
+          "source": "explicit",
+          "search_queries": [
+            "plain Greek yogurt"
+          ],
+          "intent": "Plain, unflavored Greek yogurt.",
+          "required_attributes": [
+            "plain",
+            "Greek yogurt"
+          ],
+          "usage_notes": null
+        }
+      ],
+      "context": {
+        "purpose": "Grocery shopping",
+        "adults": null,
+        "children": null,
+        "days": null,
+        "meals_per_day": null,
+        "refrigeration_available": null,
+        "cooking_equipment": [],
+        "notes": []
+      },
+      "meals": [],
+      "assumptions": []
+    },
+    "error": null
+  },
+  {
+    "case_id": 4,
+    "category": "simple",
+    "user_request": "Buy pasta, tomatoes, and bread, under $20.",
+    "plan": {
+      "goal": "Buy pasta, tomatoes, and bread for under $20.",
+      "servings": null,
+      "assumed_servings": null,
+      "ingredients_inferred": false,
+      "budget": 20.0,
+      "exclude_items": [],
+      "preferences": [],
+      "items": [
+        {
+          "name": "pasta",
+          "quantity": null,
+          "unit": null,
+          "source": "explicit",
+          "search_queries": [
+            "pasta"
+          ],
+          "intent": "Requested grocery item; choose an economical option.",
+          "required_attributes": [],
+          "usage_notes": null
+        },
+        {
+          "name": "tomatoes",
+          "quantity": null,
+          "unit": null,
+          "source": "explicit",
+          "search_queries": [
+            "tomatoes"
+          ],
+          "intent": "Requested grocery item; type and quantity unspecified.",
+          "required_attributes": [],
+          "usage_notes": null
+        },
+        {
+          "name": "bread",
+          "quantity": null,
+          "unit": null,
+          "source": "explicit",
+          "search_queries": [
+            "bread"
+          ],
+          "intent": "Requested grocery item; choose an economical option.",
+          "required_attributes": [],
+          "usage_notes": null
+        }
+      ],
+      "context": {
+        "purpose": "Grocery shopping",
+        "adults": null,
+        "children": null,
+        "days": null,
+        "meals_per_day": null,
+        "refrigeration_available": null,
+        "cooking_equipment": [],
+        "notes": [
+          "Keep the total under $20; actual cost must be checked after product selection."
+        ]
+      },
+      "meals": [],
+      "assumptions": []
+    },
+    "error": null
+  },
+  {
+    "case_id": 5,
+    "category": "recipe",
+    "user_request": "Get ingredients for lasagna for 8 people.",
+    "plan": {
+      "goal": "Buy ingredients for a classic meat lasagna serving 8 people.",
+      "servings": 8,
+      "assumed_servings": null,
+      "ingredients_inferred": true,
+      "budget": null,
+      "exclude_items": [],
+      "preferences": [],
+      "items": [
+        {
+          "name": "Lasagna noodles",
+          "quantity": 1.0,
+          "unit": "lb",
+          "source": "inferred",
+          "search_queries": [
+            "lasagna noodles"
+          ],
+          "intent": "Pasta layers for one large lasagna.",
+          "required_attributes": [],
+          "usage_notes": "Cook according to package instructions before assembling."
+        },
+        {
+          "name": "Ground beef",
+          "quantity": 2.0,
+          "unit": "lb",
+          "source": "inferred",
+          "search_queries": [
+            "ground beef"
+          ],
+          "intent": "Meat for the tomato sauce.",
+          "required_attributes": [],
+          "usage_notes": "Brown with the onion and drain excess fat."
+        },
+        {
+          "name": "Marinara sauce",
+          "quantity": 48.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "marinara pasta sauce"
+          ],
+          "intent": "Tomato sauce for the meat sauce and pasta layers.",
+          "required_attributes": [],
+          "usage_notes": "Total sauce needed; package sizes will determine the number of jars."
+        },
+        {
+          "name": "Ricotta cheese",
+          "quantity": 30.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "ricotta cheese"
+          ],
+          "intent": "Creamy cheese filling.",
+          "required_attributes": [],
+          "usage_notes": "Mix with the eggs and part of the Parmesan."
+        },
+        {
+          "name": "Shredded mozzarella cheese",
+          "quantity": 16.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "shredded mozzarella"
+          ],
+          "intent": "Cheese for the layers and topping.",
+          "required_attributes": [],
+          "usage_notes": "Reserve some for the top layer."
+        },
+        {
+          "name": "Grated Parmesan cheese",
+          "quantity": 4.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "grated Parmesan cheese"
+          ],
+          "intent": "Flavor the ricotta filling and topping.",
+          "required_attributes": [],
+          "usage_notes": "Divide between the filling and top layer."
+        },
+        {
+          "name": "Eggs",
+          "quantity": 2.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "large eggs"
+          ],
+          "intent": "Bind the ricotta filling.",
+          "required_attributes": [],
+          "usage_notes": "Assumes large eggs."
+        },
+        {
+          "name": "Yellow onion",
+          "quantity": 1.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "yellow onion"
+          ],
+          "intent": "Aromatic base for the meat sauce.",
+          "required_attributes": [],
+          "usage_notes": "Use one medium onion, diced."
+        },
+        {
+          "name": "Garlic",
+          "quantity": 1.0,
+          "unit": "bulb",
+          "source": "inferred",
+          "search_queries": [
+            "fresh garlic bulb"
+          ],
+          "intent": "Season the meat sauce.",
+          "required_attributes": [],
+          "usage_notes": "Use approximately 4 cloves; some garlic may remain."
+        },
+        {
+          "name": "Olive oil",
+          "quantity": 1.0,
+          "unit": "fl oz",
+          "source": "inferred",
+          "search_queries": [
+            "olive oil"
+          ],
+          "intent": "Saut\u00e9 the onion and garlic.",
+          "required_attributes": [],
+          "usage_notes": "Approximately 2 tablespoons."
+        },
+        {
+          "name": "Italian seasoning",
+          "quantity": 2.0,
+          "unit": "tsp",
+          "source": "inferred",
+          "search_queries": [
+            "Italian seasoning"
+          ],
+          "intent": "Season the meat sauce.",
+          "required_attributes": [],
+          "usage_notes": "Estimated recipe amount; purchase a container if not already available."
+        },
+        {
+          "name": "Salt",
+          "quantity": 1.0,
+          "unit": "tsp",
+          "source": "inferred",
+          "search_queries": [
+            "table salt"
+          ],
+          "intent": "Season the sauce and filling.",
+          "required_attributes": [],
+          "usage_notes": "Adjust to taste based on the saltiness of the sauce and cheese."
+        },
+        {
+          "name": "Ground black pepper",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "source": "inferred",
+          "search_queries": [
+            "ground black pepper"
+          ],
+          "intent": "Season the sauce and filling.",
+          "required_attributes": [],
+          "usage_notes": "Estimated recipe amount; adjust to taste."
+        }
+      ],
+      "context": {
+        "purpose": "Prepare lasagna for 8 people.",
+        "adults": null,
+        "children": null,
+        "days": 1,
+        "meals_per_day": 1,
+        "refrigeration_available": null,
+        "cooking_equipment": [
+          "Oven",
+          "Stovetop",
+          "Large skillet or saucepan",
+          "Large pot",
+          "Deep 9-by-13-inch baking dish"
+        ],
+        "notes": [
+          "Keep the meat, dairy, and eggs refrigerated before preparation.",
+          "Ingredient quantities are recipe estimates, not an optimized package-size basket."
+        ]
+      },
+      "meals": [
+        {
+          "day": 1,
+          "meal_type": "Main meal",
+          "dish": "Classic beef lasagna with ricotta, mozzarella, and Parmesan",
+          "servings": 8
+        }
+      ],
+      "assumptions": [
+        "A classic beef-and-cheese lasagna is intended; no dietary preferences were specified.",
+        "Plan for 8 main-course portions from one deep 9-by-13-inch lasagna.",
+        "An oven, stovetop, and refrigeration for perishable ingredients are assumed available.",
+        "Pantry ingredients are included because none were identified as already on hand.",
+        "Package sizes may require purchasing more than the recipe amounts."
+      ]
+    },
+    "error": null
+  },
+  {
+    "case_id": 6,
+    "category": "recipe",
+    "user_request": "Plan chicken tacos for 6 people, excluding onions.",
+    "plan": {
+      "goal": "Plan chicken tacos for 6 people, excluding onions.",
+      "servings": 6,
+      "assumed_servings": null,
+      "ingredients_inferred": true,
+      "budget": null,
+      "exclude_items": [
+        "onions"
+      ],
+      "preferences": [],
+      "items": [
+        {
+          "name": "Boneless skinless chicken",
+          "quantity": 2.0,
+          "unit": "lb",
+          "source": "inferred",
+          "search_queries": [
+            "boneless skinless chicken breast",
+            "boneless skinless chicken thighs"
+          ],
+          "intent": "Main taco filling",
+          "required_attributes": [
+            "boneless",
+            "skinless"
+          ],
+          "usage_notes": "Season, cook to an internal temperature of 165\u00b0F, and slice or shred."
+        },
+        {
+          "name": "Small tortillas",
+          "quantity": 18.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "small corn tortillas",
+            "small flour tortillas"
+          ],
+          "intent": "Three tacos per person",
+          "required_attributes": [],
+          "usage_notes": "Warm before serving."
+        },
+        {
+          "name": "Onion-free taco seasoning",
+          "quantity": 1.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "taco seasoning no onion",
+            "onion free taco seasoning"
+          ],
+          "intent": "Season the chicken without onions",
+          "required_attributes": [
+            "no onion ingredients"
+          ],
+          "usage_notes": "Verify the ingredient list excludes onion, including onion powder; use according to package directions."
+        },
+        {
+          "name": "Cooking oil",
+          "quantity": 1.0,
+          "unit": "fl oz",
+          "source": "inferred",
+          "search_queries": [
+            "olive oil",
+            "vegetable oil"
+          ],
+          "intent": "Cook the chicken",
+          "required_attributes": [],
+          "usage_notes": "About 2 tablespoons."
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 3.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "medium tomatoes"
+          ],
+          "intent": "Fresh taco topping",
+          "required_attributes": [],
+          "usage_notes": "Dice and serve without onions."
+        },
+        {
+          "name": "Shredded lettuce",
+          "quantity": 8.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "shredded lettuce"
+          ],
+          "intent": "Crunchy taco topping",
+          "required_attributes": [],
+          "usage_notes": "Serve alongside the other toppings."
+        },
+        {
+          "name": "Shredded cheese",
+          "quantity": 8.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "shredded cheddar cheese",
+            "shredded Mexican blend cheese"
+          ],
+          "intent": "Taco topping",
+          "required_attributes": [],
+          "usage_notes": "Allow roughly 1\u2153 ounces per person."
+        },
+        {
+          "name": "Plain sour cream",
+          "quantity": 8.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "plain sour cream"
+          ],
+          "intent": "Creamy taco topping",
+          "required_attributes": [
+            "plain"
+          ],
+          "usage_notes": "Serve on the side."
+        },
+        {
+          "name": "Limes",
+          "quantity": 2.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "fresh limes"
+          ],
+          "intent": "Fresh finishing juice",
+          "required_attributes": [],
+          "usage_notes": "Cut into wedges for serving."
+        }
+      ],
+      "context": {
+        "purpose": "One chicken taco meal for 6 people",
+        "adults": null,
+        "children": null,
+        "days": 1,
+        "meals_per_day": 1,
+        "refrigeration_available": null,
+        "cooking_equipment": [
+          "stovetop",
+          "skillet",
+          "knife",
+          "cutting board",
+          "food thermometer"
+        ],
+        "notes": [
+          "Exclude onions from the filling, toppings, and prepared ingredients.",
+          "Verify prepared-product ingredient lists for onion ingredients; this is an exclusion, not an assumed medical allergy."
+        ]
+      },
+      "meals": [
+        {
+          "day": 1,
+          "meal_type": "Main meal",
+          "dish": "Chicken tacos with lettuce, tomatoes, cheese, sour cream, and lime; no onions",
+          "servings": 6
+        }
+      ],
+      "assumptions": [
+        "Plan for three small tacos per person, with 2 lb of raw boneless chicken shared across 6 people.",
+        "A stovetop, skillet, and safe refrigerated storage for perishables are assumed available.",
+        "Quantities are estimated recipe needs; actual purchase quantities depend on available package sizes."
+      ]
+    },
+    "error": null
+  },
+  {
+    "case_id": 7,
+    "category": "recipe",
+    "user_request": "Plan a vegetarian chili dinner for 10 people.",
+    "plan": {
+      "goal": "Prepare a vegetarian chili dinner with rice and shredded cheese for 10 people.",
+      "servings": 10,
+      "assumed_servings": null,
+      "ingredients_inferred": true,
+      "budget": null,
+      "exclude_items": [],
+      "preferences": [
+        "vegetarian"
+      ],
+      "items": [
+        {
+          "name": "Canned kidney beans",
+          "quantity": 30.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "canned kidney beans"
+          ],
+          "intent": "Protein and texture for the chili",
+          "required_attributes": [
+            "vegetarian"
+          ],
+          "usage_notes": "Approximately two 15-oz cans; drain and rinse."
+        },
+        {
+          "name": "Canned black beans",
+          "quantity": 30.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "canned black beans"
+          ],
+          "intent": "Protein and variety for the chili",
+          "required_attributes": [
+            "vegetarian"
+          ],
+          "usage_notes": "Approximately two 15-oz cans; drain and rinse."
+        },
+        {
+          "name": "Canned pinto beans",
+          "quantity": 15.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "canned pinto beans"
+          ],
+          "intent": "Additional beans for a hearty chili",
+          "required_attributes": [
+            "vegetarian"
+          ],
+          "usage_notes": "Approximately one 15-oz can; drain and rinse."
+        },
+        {
+          "name": "Canned diced tomatoes",
+          "quantity": 56.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "canned diced tomatoes"
+          ],
+          "intent": "Tomato base for the chili",
+          "required_attributes": [],
+          "usage_notes": "Approximately two 28-oz cans; include the juices."
+        },
+        {
+          "name": "Tomato paste",
+          "quantity": 6.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "tomato paste"
+          ],
+          "intent": "Thicken the chili and deepen its flavor",
+          "required_attributes": [],
+          "usage_notes": "Use one approximately 6-oz can."
+        },
+        {
+          "name": "Yellow onions",
+          "quantity": 2.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "yellow onion"
+          ],
+          "intent": "Aromatic base for the chili",
+          "required_attributes": [],
+          "usage_notes": "Use medium-to-large onions, diced."
+        },
+        {
+          "name": "Bell peppers",
+          "quantity": 3.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "bell peppers"
+          ],
+          "intent": "Vegetables for the chili",
+          "required_attributes": [],
+          "usage_notes": "Dice; any mix of colors works."
+        },
+        {
+          "name": "Garlic",
+          "quantity": 1.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "garlic bulb"
+          ],
+          "intent": "Aromatic seasoning for the chili",
+          "required_attributes": [],
+          "usage_notes": "Buy one bulb; use approximately 6 cloves."
+        },
+        {
+          "name": "Vegetable broth",
+          "quantity": 16.0,
+          "unit": "fl oz",
+          "source": "inferred",
+          "search_queries": [
+            "vegetable broth"
+          ],
+          "intent": "Liquid for simmering the chili",
+          "required_attributes": [
+            "vegetarian"
+          ],
+          "usage_notes": "Add gradually to reach the desired thickness."
+        },
+        {
+          "name": "Olive oil",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source": "inferred",
+          "search_queries": [
+            "olive oil"
+          ],
+          "intent": "Saut\u00e9 the onions, peppers, and garlic",
+          "required_attributes": [],
+          "usage_notes": "Amount required for cooking; purchase a suitable bottle only if needed."
+        },
+        {
+          "name": "Chili powder",
+          "quantity": 3.0,
+          "unit": "tbsp",
+          "source": "inferred",
+          "search_queries": [
+            "chili powder seasoning"
+          ],
+          "intent": "Main chili seasoning",
+          "required_attributes": [],
+          "usage_notes": "Assumes a mild chili seasoning blend, not pure ground hot chile; adjust to taste."
+        },
+        {
+          "name": "Ground cumin",
+          "quantity": 2.0,
+          "unit": "tsp",
+          "source": "inferred",
+          "search_queries": [
+            "ground cumin"
+          ],
+          "intent": "Warm, earthy seasoning for the chili",
+          "required_attributes": [],
+          "usage_notes": "Stir in with the chili powder."
+        },
+        {
+          "name": "Salt",
+          "quantity": 1.0,
+          "unit": "tsp",
+          "source": "inferred",
+          "search_queries": [
+            "table salt"
+          ],
+          "intent": "Season the chili",
+          "required_attributes": [],
+          "usage_notes": "Estimated amount; add to taste after accounting for the broth and canned ingredients."
+        },
+        {
+          "name": "Ground black pepper",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "source": "inferred",
+          "search_queries": [
+            "ground black pepper"
+          ],
+          "intent": "Season the chili",
+          "required_attributes": [],
+          "usage_notes": "Adjust to taste."
+        },
+        {
+          "name": "Long-grain white rice",
+          "quantity": 1.0,
+          "unit": "lb",
+          "source": "inferred",
+          "search_queries": [
+            "long grain white rice"
+          ],
+          "intent": "Serve beneath or alongside the chili",
+          "required_attributes": [],
+          "usage_notes": "Dry weight; prepare according to package directions with water."
+        },
+        {
+          "name": "Shredded cheddar cheese",
+          "quantity": 8.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "vegetarian shredded cheddar",
+            "cheddar microbial rennet"
+          ],
+          "intent": "Optional topping served at the table",
+          "required_attributes": [
+            "vegetarian",
+            "made without animal-derived rennet"
+          ],
+          "usage_notes": "Verify suitability for vegetarians from the label or manufacturer."
+        }
+      ],
+      "context": {
+        "purpose": "Vegetarian chili dinner for 10 people",
+        "adults": null,
+        "children": null,
+        "days": 1,
+        "meals_per_day": 1,
+        "refrigeration_available": null,
+        "cooking_equipment": [
+          "Large heavy-bottomed pot",
+          "Saucepan or rice cooker",
+          "Stovetop",
+          "Knife and cutting board",
+          "Can opener"
+        ],
+        "notes": [
+          "Saut\u00e9 the onions and peppers in oil until softened. Add garlic, spices, and tomato paste, then stir briefly.",
+          "Add tomatoes, drained beans, and broth. Simmer for 30\u201340 minutes, stirring occasionally and adjusting thickness with water if needed.",
+          "Cook rice separately and serve with chili and cheese on the side.",
+          "Refrigerate perishable toppings and leftovers promptly."
+        ]
+      },
+      "meals": [
+        {
+          "day": 1,
+          "meal_type": "dinner",
+          "dish": "Three-bean vegetarian chili over rice with optional shredded cheddar",
+          "servings": 10
+        }
+      ],
+      "assumptions": [
+        "Plan provides 10 hearty dinner portions; no adult/child breakdown was supplied.",
+        "Vegetarian is interpreted as allowing dairy, but not meat, meat broth, or animal-derived rennet.",
+        "A stovetop, large pot, water, and basic preparation tools are available.",
+        "All ingredients are listed because pantry inventory was not provided; check existing supplies before purchasing.",
+        "Canned bean quantities refer to labeled contents before draining.",
+        "Quantities are recipe estimates, not a package-optimized or availability-verified basket."
+      ]
+    },
+    "error": null
+  },
+  {
+    "case_id": 8,
+    "category": "recipe",
+    "user_request": "What groceries do I need for pancakes and fruit for 4?",
+    "plan": {
+      "goal": "Groceries for pancakes and fruit for 4 people",
+      "servings": 4,
+      "assumed_servings": null,
+      "ingredients_inferred": true,
+      "budget": null,
+      "exclude_items": [],
+      "preferences": [],
+      "items": [
+        {
+          "name": "All-purpose flour",
+          "quantity": 9.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "all purpose flour"
+          ],
+          "intent": "Make pancake batter",
+          "required_attributes": [],
+          "usage_notes": "About 2 cups; check your pantry before buying."
+        },
+        {
+          "name": "Milk",
+          "quantity": 16.0,
+          "unit": "fl oz",
+          "source": "inferred",
+          "search_queries": [
+            "milk"
+          ],
+          "intent": "Liquid for pancake batter",
+          "required_attributes": [],
+          "usage_notes": "Use up to 2 cups, adjusting for your preferred batter thickness."
+        },
+        {
+          "name": "Eggs",
+          "quantity": 2.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "eggs"
+          ],
+          "intent": "Bind the pancake batter",
+          "required_attributes": [],
+          "usage_notes": null
+        },
+        {
+          "name": "Baking powder",
+          "quantity": 0.5,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "baking powder"
+          ],
+          "intent": "Help pancakes rise",
+          "required_attributes": [],
+          "usage_notes": "About 1 tablespoon; check your pantry before buying."
+        },
+        {
+          "name": "Granulated sugar",
+          "quantity": 1.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "granulated sugar"
+          ],
+          "intent": "Lightly sweeten pancake batter",
+          "required_attributes": [],
+          "usage_notes": "About 2 tablespoons; check your pantry before buying."
+        },
+        {
+          "name": "Salt",
+          "quantity": 0.1,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "table salt"
+          ],
+          "intent": "Season pancake batter",
+          "required_attributes": [],
+          "usage_notes": "About 1/2 teaspoon; check your pantry before buying."
+        },
+        {
+          "name": "Butter",
+          "quantity": 3.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "butter"
+          ],
+          "intent": "Use in the batter and grease the pan",
+          "required_attributes": [],
+          "usage_notes": "About 4 tablespoons for the batter and 2 tablespoons for cooking."
+        },
+        {
+          "name": "Strawberries",
+          "quantity": 1.0,
+          "unit": "lb",
+          "source": "inferred",
+          "search_queries": [
+            "fresh strawberries"
+          ],
+          "intent": "Serve alongside or on top of pancakes",
+          "required_attributes": [],
+          "usage_notes": "Wash, hull, and slice."
+        },
+        {
+          "name": "Bananas",
+          "quantity": 2.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "bananas"
+          ],
+          "intent": "Slice and serve with the strawberries",
+          "required_attributes": [],
+          "usage_notes": null
+        }
+      ],
+      "context": {
+        "purpose": "One pancake-and-fruit meal for 4 people",
+        "adults": null,
+        "children": null,
+        "days": null,
+        "meals_per_day": null,
+        "refrigeration_available": null,
+        "cooking_equipment": [],
+        "notes": [
+          "Check pantry staples before shopping."
+        ]
+      },
+      "meals": [
+        {
+          "day": null,
+          "meal_type": "breakfast",
+          "dish": "Homemade pancakes with strawberries and bananas",
+          "servings": 4
+        }
+      ],
+      "assumptions": [
+        "Plan approximately 12 medium pancakes, or 3 per person.",
+        "Use a standard pancake recipe containing wheat flour, milk, and eggs.",
+        "Strawberries and bananas were selected because the fruit type was not specified.",
+        "Quantities represent estimated amounts needed, not necessarily retail package sizes.",
+        "Fruit serves as the topping; syrup is not included."
+      ]
+    },
+    "error": null
+  },
+  {
+    "case_id": 9,
+    "category": "family",
+    "user_request": "Plan three simple dinners for two adults and two children.",
+    "plan": {
+      "goal": "Plan three simple dinners for two adults and two children.",
+      "servings": null,
+      "assumed_servings": 4,
+      "ingredients_inferred": true,
+      "budget": null,
+      "exclude_items": [],
+      "preferences": [
+        "Simple dinners"
+      ],
+      "items": [
+        {
+          "name": "Pasta",
+          "quantity": 8.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "penne pasta",
+            "rotini pasta"
+          ],
+          "intent": "Dinner 1: pasta with turkey tomato sauce.",
+          "required_attributes": [],
+          "usage_notes": "Cook all 8 oz for the family."
+        },
+        {
+          "name": "Ground turkey",
+          "quantity": 0.75,
+          "unit": "lb",
+          "source": "inferred",
+          "search_queries": [
+            "ground turkey"
+          ],
+          "intent": "Protein for the pasta sauce.",
+          "required_attributes": [],
+          "usage_notes": "Brown thoroughly before adding marinara."
+        },
+        {
+          "name": "Marinara sauce",
+          "quantity": 16.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "marinara pasta sauce"
+          ],
+          "intent": "Ready-made sauce to keep dinner preparation simple.",
+          "required_attributes": [],
+          "usage_notes": "Use 16 oz in the turkey pasta sauce."
+        },
+        {
+          "name": "Boneless chicken",
+          "quantity": 1.0,
+          "unit": "lb",
+          "source": "inferred",
+          "search_queries": [
+            "boneless chicken breast",
+            "boneless chicken thighs"
+          ],
+          "intent": "Dinner 2: skillet chicken with rice and broccoli.",
+          "required_attributes": [
+            "boneless"
+          ],
+          "usage_notes": "Cut into small pieces for faster cooking; cook to 165\u00b0F."
+        },
+        {
+          "name": "White rice",
+          "quantity": 6.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "long grain white rice"
+          ],
+          "intent": "Side dish for the chicken dinner.",
+          "required_attributes": [],
+          "usage_notes": "Quantity is dry weight; cook according to package directions."
+        },
+        {
+          "name": "Frozen broccoli florets",
+          "quantity": 12.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "frozen broccoli florets"
+          ],
+          "intent": "Easy vegetable side for the chicken dinner.",
+          "required_attributes": [
+            "frozen"
+          ],
+          "usage_notes": "Steam or simmer according to package directions."
+        },
+        {
+          "name": "Medium flour tortillas",
+          "quantity": 6.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "medium flour tortillas"
+          ],
+          "intent": "Dinner 3: black bean and cheese quesadillas.",
+          "required_attributes": [],
+          "usage_notes": "Make six folded quesadillas: two per adult and one per child."
+        },
+        {
+          "name": "Canned black beans",
+          "quantity": 15.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "canned black beans"
+          ],
+          "intent": "Quesadilla filling.",
+          "required_attributes": [
+            "canned"
+          ],
+          "usage_notes": "Quantity is labeled can weight before draining. Drain, rinse, and lightly mash."
+        },
+        {
+          "name": "Shredded cheddar cheese",
+          "quantity": 6.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "shredded cheddar cheese"
+          ],
+          "intent": "Quesadilla filling.",
+          "required_attributes": [
+            "shredded"
+          ],
+          "usage_notes": "Divide among the six folded quesadillas."
+        },
+        {
+          "name": "Carrots",
+          "quantity": 8.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "fresh carrots"
+          ],
+          "intent": "Vegetable side for the quesadilla dinner.",
+          "required_attributes": [],
+          "usage_notes": "Steam until tender; cut appropriately for the children's ages."
+        },
+        {
+          "name": "Cooking oil",
+          "quantity": 2.0,
+          "unit": "fl oz",
+          "source": "inferred",
+          "search_queries": [
+            "olive oil",
+            "canola oil"
+          ],
+          "intent": "Cooking fat shared across all three dinners.",
+          "required_attributes": [],
+          "usage_notes": "Total allowance of approximately four tablespoons for browning turkey, cooking chicken, and toasting quesadillas."
+        },
+        {
+          "name": "Salt",
+          "quantity": 0.2,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "table salt"
+          ],
+          "intent": "Basic seasoning across the dinners.",
+          "required_attributes": [],
+          "usage_notes": "Estimated total allowance; season to taste, accounting for salt already in sauce, beans, and cheese."
+        },
+        {
+          "name": "Black pepper",
+          "quantity": 0.05,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "ground black pepper"
+          ],
+          "intent": "Basic seasoning for turkey and chicken.",
+          "required_attributes": [
+            "ground"
+          ],
+          "usage_notes": "Estimated total allowance; use to taste."
+        }
+      ],
+      "context": {
+        "purpose": "Three simple family dinners",
+        "adults": 2,
+        "children": 2,
+        "days": 3,
+        "meals_per_day": 1,
+        "refrigeration_available": null,
+        "cooking_equipment": [],
+        "notes": [
+          "Only dinners are planned; breakfasts, lunches, snacks, and drinks are not included.",
+          "Each dinner is intended to take approximately 20\u201330 minutes.",
+          "The plan requires refrigeration for meat and cheese and freezer storage for broccoli until used."
+        ]
+      },
+      "meals": [
+        {
+          "day": 1,
+          "meal_type": "dinner",
+          "dish": "Pasta with turkey marinara: brown the turkey, stir in sauce, and serve over cooked pasta.",
+          "servings": 4
+        },
+        {
+          "day": 2,
+          "meal_type": "dinner",
+          "dish": "Skillet chicken with rice and steamed broccoli: cook the rice, saut\u00e9 seasoned chicken pieces, and steam the broccoli.",
+          "servings": 4
+        },
+        {
+          "day": 3,
+          "meal_type": "dinner",
+          "dish": "Black bean and cheese quesadillas with tender steamed carrots: fill and fold tortillas, toast in a skillet, and serve with carrots.",
+          "servings": 4
+        }
+      ],
+      "assumptions": [
+        "Four diners are planned. Because children's ages and appetites were not provided, quantities allow roughly one adult portion per adult and half an adult portion per child, totaling about three adult-equivalent portions per dinner.",
+        "The three dinners are assigned to three days; they do not need to be consecutive.",
+        "A stove, skillet, saucepan, basic utensils, and appropriate cold storage are assumed available.",
+        "No dietary restrictions or ingredient dislikes were specified.",
+        "Quantities describe estimated amounts needed, not verified retail package sizes. Package selection may leave leftovers.",
+        "Pantry ingredients are included because existing supplies were not specified."
+      ]
+    },
+    "error": null
+  },
+  {
+    "case_id": 10,
+    "category": "family",
+    "user_request": "Buy lunch supplies for 2 adults and 3 kids for five school days.",
+    "plan": {
+      "goal": "Provide five school-day lunches for 2 adults and 3 kids, totaling 25 packed lunches.",
+      "servings": null,
+      "assumed_servings": 5,
+      "ingredients_inferred": true,
+      "budget": null,
+      "exclude_items": [],
+      "preferences": [],
+      "items": [
+        {
+          "name": "Sandwich bread",
+          "quantity": 1.0,
+          "unit": "loaf",
+          "source": "inferred",
+          "search_queries": [
+            "sandwich bread"
+          ],
+          "intent": "Sandwiches on days 1 and 5.",
+          "required_attributes": [],
+          "usage_notes": "Allow 20 slices total; select a loaf with at least 20 usable slices or adjust the package count."
+        },
+        {
+          "name": "Deli turkey",
+          "quantity": 16.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "sliced deli turkey"
+          ],
+          "intent": "Sandwich and wrap filling.",
+          "required_attributes": [],
+          "usage_notes": "Use 8 oz on day 1 and 8 oz on day 4, allocating larger portions to adults. Refrigerate and follow the package's storage instructions."
+        },
+        {
+          "name": "Cheddar cheese",
+          "quantity": 14.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "cheddar cheese block"
+          ],
+          "intent": "Sandwiches, wraps, and pasta salad.",
+          "required_attributes": [],
+          "usage_notes": "Allocate 5 oz each to days 1 and 4 and 4 oz to day 3. Slice or cube as needed."
+        },
+        {
+          "name": "Flour tortillas",
+          "quantity": 10.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "flour tortillas"
+          ],
+          "intent": "Five wraps each on days 2 and 4.",
+          "required_attributes": [],
+          "usage_notes": "Use one tortilla per person with smaller filling portions for kids."
+        },
+        {
+          "name": "Hummus",
+          "quantity": 10.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "plain hummus"
+          ],
+          "intent": "Protein-rich spread for day 2 vegetable wraps.",
+          "required_attributes": [],
+          "usage_notes": "Divide among five wraps, with larger portions for adults."
+        },
+        {
+          "name": "Cucumbers",
+          "quantity": 2.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "cucumber"
+          ],
+          "intent": "Vegetable wraps and pasta salad.",
+          "required_attributes": [],
+          "usage_notes": "Use one on day 2 and one on day 3."
+        },
+        {
+          "name": "Carrots",
+          "quantity": 1.0,
+          "unit": "lb",
+          "source": "inferred",
+          "search_queries": [
+            "carrots"
+          ],
+          "intent": "Wrap filling and vegetable sides.",
+          "required_attributes": [],
+          "usage_notes": "Divide between days 2 and 4; grate or cut appropriately for the children's ages."
+        },
+        {
+          "name": "Dry pasta",
+          "quantity": 8.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "rotini pasta",
+            "small shell pasta"
+          ],
+          "intent": "Base for day 3 chickpea pasta salad.",
+          "required_attributes": [],
+          "usage_notes": "Cook, cool promptly, and combine with chickpeas, cheese, cucumber, tomatoes, and dressing."
+        },
+        {
+          "name": "Canned chickpeas",
+          "quantity": 15.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "canned chickpeas"
+          ],
+          "intent": "Protein for day 3 pasta salad.",
+          "required_attributes": [],
+          "usage_notes": "Quantity is the labeled can weight before draining. Drain and rinse before adding."
+        },
+        {
+          "name": "Cherry tomatoes",
+          "quantity": 1.0,
+          "unit": "pint",
+          "source": "inferred",
+          "search_queries": [
+            "cherry tomatoes"
+          ],
+          "intent": "Vegetables for day 3 pasta salad.",
+          "required_attributes": [],
+          "usage_notes": "Cut lengthwise into quarters for young children."
+        },
+        {
+          "name": "Italian dressing",
+          "quantity": 4.0,
+          "unit": "fl oz",
+          "source": "inferred",
+          "search_queries": [
+            "Italian salad dressing"
+          ],
+          "intent": "Season day 3 pasta salad.",
+          "required_attributes": [],
+          "usage_notes": "Estimated recipe amount; a retail bottle may contain more."
+        },
+        {
+          "name": "Apples",
+          "quantity": 10.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "fresh apples"
+          ],
+          "intent": "Fruit sides on days 1 and 4.",
+          "required_attributes": [],
+          "usage_notes": "One per person on each day; slice thinly for younger children."
+        },
+        {
+          "name": "Bananas",
+          "quantity": 5.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "bananas"
+          ],
+          "intent": "Fruit side on day 2.",
+          "required_attributes": [],
+          "usage_notes": "One per person."
+        },
+        {
+          "name": "Grapes",
+          "quantity": 1.0,
+          "unit": "lb",
+          "source": "inferred",
+          "search_queries": [
+            "seedless grapes"
+          ],
+          "intent": "Fruit side on day 3.",
+          "required_attributes": [],
+          "usage_notes": "Divide among five lunches. Quarter lengthwise for young children."
+        },
+        {
+          "name": "Oranges",
+          "quantity": 5.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "oranges"
+          ],
+          "intent": "Fruit side on day 5.",
+          "required_attributes": [],
+          "usage_notes": "One per person; peel or cut before packing if needed."
+        },
+        {
+          "name": "Sunflower seed butter",
+          "quantity": 5.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "sunflower seed butter"
+          ],
+          "intent": "Sandwich filling for day 5.",
+          "required_attributes": [],
+          "usage_notes": "Divide among five sandwiches, with larger portions for adults. This choice does not establish allergy safety or school approval."
+        },
+        {
+          "name": "Jam",
+          "quantity": 3.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "strawberry jam",
+            "grape jam"
+          ],
+          "intent": "Pair with sunflower seed butter on day 5.",
+          "required_attributes": [],
+          "usage_notes": "Estimated amount for five sandwiches; a retail jar may contain more."
+        }
+      ],
+      "context": {
+        "purpose": "Five days of packed lunches for a family.",
+        "adults": 2,
+        "children": 3,
+        "days": 5,
+        "meals_per_day": 1,
+        "refrigeration_available": null,
+        "cooking_equipment": [
+          "Stove and pot assumed available for cooking pasta",
+          "Knife and cutting board assumed available"
+        ],
+        "notes": [
+          "Refrigeration at home is assumed; school or workplace refrigeration was not specified.",
+          "Keep perishable lunches cold in a refrigerator or insulated lunch bag with sufficient frozen cold sources.",
+          "Lunch bags, reusable containers, ice packs, and drinking water are assumed available.",
+          "Check school food rules and any dietary restrictions before purchasing."
+        ]
+      },
+      "meals": [
+        {
+          "day": 1,
+          "meal_type": "lunch",
+          "dish": "Turkey and cheddar sandwiches with apples",
+          "servings": 5
+        },
+        {
+          "day": 2,
+          "meal_type": "lunch",
+          "dish": "Hummus, cucumber, and carrot wraps with bananas",
+          "servings": 5
+        },
+        {
+          "day": 3,
+          "meal_type": "lunch",
+          "dish": "Chickpea pasta salad with cheddar, cucumber, tomatoes, and grapes",
+          "servings": 5
+        },
+        {
+          "day": 4,
+          "meal_type": "lunch",
+          "dish": "Turkey and cheddar wraps with carrots and apples",
+          "servings": 5
+        },
+        {
+          "day": 5,
+          "meal_type": "lunch",
+          "dish": "Sunflower seed butter and jam sandwiches with oranges",
+          "servings": 5
+        }
+      ],
+      "assumptions": [
+        "Each lunch serves five people. For filling and pasta quantities, each child is estimated to eat about two-thirds of an adult portion, giving approximately four adult-equivalent portions per day.",
+        "Children's ages and appetites are unknown; bread, tortillas, and whole fruit are allocated by person, while fillings are divided into larger adult and smaller child portions.",
+        "No allergies, dietary preferences, or budget were specified.",
+        "Prepare pasta salad the evening before or morning of day 3 and refrigerate promptly. Do not prepare all five days of perishable lunches at once.",
+        "Check turkey storage instructions; if necessary, freeze the day 4 portion promptly and thaw it in the refrigerator before use.",
+        "Quantities are estimated food requirements, not verified retail package sizes. Product retrieval and package-size optimization may result in leftovers."
+      ]
+    },
+    "error": null
+  },
+  {
+    "case_id": 11,
+    "category": "family",
+    "user_request": "Plan affordable breakfasts for a family of five for a week.",
+    "plan": {
+      "goal": "Plan seven affordable, varied family breakfasts for five people, using shared ingredients to limit waste.",
+      "servings": null,
+      "assumed_servings": 5,
+      "ingredients_inferred": true,
+      "budget": null,
+      "exclude_items": [],
+      "preferences": [
+        "Affordable breakfasts"
+      ],
+      "items": [
+        {
+          "name": "Old-fashioned oats",
+          "quantity": 12.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "old fashioned rolled oats"
+          ],
+          "intent": "Make oatmeal twice and toasted oat toppings once.",
+          "required_attributes": [],
+          "usage_notes": "Use 4 oz on each of days 1, 3, and 5. Dry-toast the yogurt topping in a skillet."
+        },
+        {
+          "name": "Milk",
+          "quantity": 32.0,
+          "unit": "fl oz",
+          "source": "inferred",
+          "search_queries": [
+            "milk"
+          ],
+          "intent": "Prepare oatmeal with milk and water.",
+          "required_attributes": [],
+          "usage_notes": "Use 16 fl oz per oatmeal breakfast, adding water as needed."
+        },
+        {
+          "name": "Bananas",
+          "quantity": 16.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "bananas"
+          ],
+          "intent": "Fruit for oatmeal and peanut butter toast.",
+          "required_attributes": [],
+          "usage_notes": "Slice and share four bananas at each breakfast on days 1, 4, 5, and 7. Choose a mix of ripeness levels."
+        },
+        {
+          "name": "Eggs",
+          "quantity": 12.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "dozen eggs"
+          ],
+          "intent": "Scrambled eggs for two breakfasts.",
+          "required_attributes": [],
+          "usage_notes": "Use six eggs per breakfast on days 2 and 6, dividing portions by appetite."
+        },
+        {
+          "name": "Sliced bread",
+          "quantity": 2.0,
+          "unit": "loaf",
+          "source": "inferred",
+          "search_queries": [
+            "sandwich bread"
+          ],
+          "intent": "Toast for egg breakfasts and peanut butter breakfasts.",
+          "required_attributes": [],
+          "usage_notes": "Plan for 32 slices total: eight slices on each of days 2, 4, 6, and 7. Assumes at least 16 usable slices per loaf; verify package size."
+        },
+        {
+          "name": "Oranges",
+          "quantity": 8.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "oranges"
+          ],
+          "intent": "Fruit alongside eggs and toast.",
+          "required_attributes": [],
+          "usage_notes": "Cut and share four oranges on each of days 2 and 6."
+        },
+        {
+          "name": "Plain yogurt",
+          "quantity": 32.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "plain yogurt large tub"
+          ],
+          "intent": "Family yogurt bowls with apples and toasted oats.",
+          "required_attributes": [],
+          "usage_notes": "Use on day 3, distributing the tub among five mixed-size portions."
+        },
+        {
+          "name": "Apples",
+          "quantity": 4.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "apples"
+          ],
+          "intent": "Chopped fruit for yogurt bowls.",
+          "required_attributes": [],
+          "usage_notes": "Chop and share across the five bowls on day 3."
+        },
+        {
+          "name": "Peanut butter",
+          "quantity": 8.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "peanut butter"
+          ],
+          "intent": "Spread for banana toast on two mornings.",
+          "required_attributes": [],
+          "usage_notes": "Use about 4 oz per breakfast on days 4 and 7."
+        },
+        {
+          "name": "Cooking oil",
+          "quantity": 1.0,
+          "unit": "fl oz",
+          "source": "inferred",
+          "search_queries": [
+            "vegetable cooking oil"
+          ],
+          "intent": "Keep scrambled eggs from sticking.",
+          "required_attributes": [],
+          "usage_notes": "Allow about one tablespoon per egg breakfast; skip purchasing if already available."
+        }
+      ],
+      "context": {
+        "purpose": "Affordable family breakfasts for one week",
+        "adults": null,
+        "children": null,
+        "days": 7,
+        "meals_per_day": 1,
+        "refrigeration_available": true,
+        "cooking_equipment": [
+          "Stovetop",
+          "Saucepan",
+          "Skillet",
+          "Toaster or skillet for toast",
+          "Knife and cutting board"
+        ],
+        "notes": [
+          "Family size is five; ages and adult/child breakdown were not provided.",
+          "Refrigeration and basic kitchen equipment are assumed.",
+          "Compare unit prices and consider store-brand products where less expensive.",
+          "Quantities are recipe needs, not verified retail package sizes or a priced basket."
+        ]
+      },
+      "meals": [
+        {
+          "day": 1,
+          "meal_type": "breakfast",
+          "dish": "Banana oatmeal made with milk and water",
+          "servings": 5
+        },
+        {
+          "day": 2,
+          "meal_type": "breakfast",
+          "dish": "Scrambled eggs, toast, and orange wedges",
+          "servings": 5
+        },
+        {
+          "day": 3,
+          "meal_type": "breakfast",
+          "dish": "Plain yogurt bowls with chopped apples and skillet-toasted oats",
+          "servings": 5
+        },
+        {
+          "day": 4,
+          "meal_type": "breakfast",
+          "dish": "Peanut butter and banana toast",
+          "servings": 5
+        },
+        {
+          "day": 5,
+          "meal_type": "breakfast",
+          "dish": "Banana oatmeal made with milk and water",
+          "servings": 5
+        },
+        {
+          "day": 6,
+          "meal_type": "breakfast",
+          "dish": "Scrambled eggs, toast, and orange wedges",
+          "servings": 5
+        },
+        {
+          "day": 7,
+          "meal_type": "breakfast",
+          "dish": "Peanut butter and banana toast",
+          "servings": 5
+        }
+      ],
+      "assumptions": [
+        "For quantity estimates only, assume two adults and three children, with each child eating about two-thirds of an adult portion. This is approximately four adult-equivalent portions divided among five people.",
+        "If the family includes more adults or hungry teenagers, increase quantities accordingly.",
+        "No dietary restrictions were provided; the plan includes milk, eggs, wheat, and peanuts.",
+        "Water is available, and no sweeteners or seasonings are essential to these breakfasts.",
+        "No dollar budget was specified. Affordability is a target; actual cost depends on retrieved products, local prices, and package sizes.",
+        "Freeze part of the bread if needed to keep it fresh through the week."
+      ]
+    },
+    "error": null
+  },
+  {
+    "case_id": 12,
+    "category": "family",
+    "user_request": "Plan a birthday picnic for 12 people under $100.",
+    "plan": {
+      "goal": "Plan a birthday picnic for 12 people with a total spending target under $100.",
+      "servings": 12,
+      "assumed_servings": null,
+      "ingredients_inferred": true,
+      "budget": 100.0,
+      "exclude_items": [],
+      "preferences": [],
+      "items": [
+        {
+          "name": "Canned black beans",
+          "quantity": 90.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "canned black beans"
+          ],
+          "intent": "Main protein for black bean and corn picnic wraps.",
+          "required_attributes": [],
+          "usage_notes": "Approximately six 15-oz cans; drain before mixing. Quantity refers to labeled can weight, not drained weight."
+        },
+        {
+          "name": "Canned corn",
+          "quantity": 30.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "canned sweet corn"
+          ],
+          "intent": "Mix with black beans and salsa for the wrap filling.",
+          "required_attributes": [],
+          "usage_notes": "Approximately two 15-oz cans; drain before mixing. Quantity refers to labeled can weight."
+        },
+        {
+          "name": "Flour tortillas",
+          "quantity": 24.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "medium flour tortillas"
+          ],
+          "intent": "Provide two medium wraps per person.",
+          "required_attributes": [
+            "ready to eat without heating"
+          ],
+          "usage_notes": "Select approximately 8-inch tortillas. Assemble just before eating to prevent sogginess."
+        },
+        {
+          "name": "Mild salsa",
+          "quantity": 16.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "mild tomato salsa"
+          ],
+          "intent": "Season and moisten the bean-and-corn filling without a separate dressing.",
+          "required_attributes": [],
+          "usage_notes": "Use one jar across all 24 wraps; open at serving time."
+        },
+        {
+          "name": "Tortilla chips",
+          "quantity": 18.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "tortilla chips"
+          ],
+          "intent": "Crunchy picnic side.",
+          "required_attributes": [],
+          "usage_notes": "Allow approximately 1.5 oz per person."
+        },
+        {
+          "name": "Oranges",
+          "quantity": 12.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "oranges"
+          ],
+          "intent": "Easy, individually portioned fruit side.",
+          "required_attributes": [],
+          "usage_notes": "One orange per person; wash before packing."
+        },
+        {
+          "name": "Birthday cupcakes",
+          "quantity": 12.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "birthday cupcakes",
+            "frosted cupcakes dozen"
+          ],
+          "intent": "Individual birthday desserts without needing a cake knife.",
+          "required_attributes": [
+            "storage instructions permit transport and serving without refrigeration"
+          ],
+          "usage_notes": "Choose a budget-friendly assortment without refrigeration-required filling or frosting; verify the actual product's storage instructions."
+        },
+        {
+          "name": "Drinking water",
+          "quantity": 3.0,
+          "unit": "gallon",
+          "source": "inferred",
+          "search_queries": [
+            "drinking water gallon"
+          ],
+          "intent": "Picnic beverages for 12 people.",
+          "required_attributes": [],
+          "usage_notes": "Provides 32 fl oz per person. Bring more water from home for hot weather or an extended outing."
+        },
+        {
+          "name": "Birthday candles",
+          "quantity": 1.0,
+          "unit": "package",
+          "source": "inferred",
+          "search_queries": [
+            "birthday candles"
+          ],
+          "intent": "Birthday celebration with the cupcakes.",
+          "required_attributes": [],
+          "usage_notes": "Use only if the picnic location permits open flames; bring an existing lighter."
+        }
+      ],
+      "context": {
+        "purpose": "Birthday picnic",
+        "adults": null,
+        "children": null,
+        "days": 1,
+        "meals_per_day": 1,
+        "refrigeration_available": null,
+        "cooking_equipment": [],
+        "notes": [
+          "Plan one no-cook picnic meal for 12 people; no on-site stove is needed.",
+          "Bring a can opener, strainer, mixing bowl, serving spoon, hand-cleaning supplies, reusable plates or food containers, cups or refillable bottles, napkins, and a trash bag from home.",
+          "Keep canned ingredients unopened until preparation. Verify storage directions for tortillas, salsa, and cupcakes rather than assuming they are suitable for unrefrigerated transport.",
+          "Prepare the filling immediately before serving, or transport prepared filling in an insulated cooler at 40\u00b0F or below.",
+          "Discard perishable prepared food after two hours without temperature control, or one hour when the temperature is above 90\u00b0F."
+        ]
+      },
+      "meals": [
+        {
+          "day": 1,
+          "meal_type": "Picnic lunch",
+          "dish": "Black bean, corn, and mild salsa wraps with tortilla chips and oranges",
+          "servings": 12
+        },
+        {
+          "day": 1,
+          "meal_type": "Birthday dessert",
+          "dish": "Birthday cupcakes",
+          "servings": 12
+        }
+      ],
+      "assumptions": [
+        "The 12 guests' ages were not provided, so quantities allow 12 adult-sized portions rather than assuming a particular adult/child split.",
+        "Each person receives two medium wraps, 1.5 oz of chips, one orange, one cupcake, and approximately 32 fl oz of water.",
+        "No dietary restrictions were specified. Confirm guest requirements before purchase; if serious allergies are reported, verify ingredients and cross-contact information on actual products.",
+        "Reusable serving supplies and basic preparation equipment are available at home and do not need to be purchased.",
+        "The $100 limit is a shopping target, not a verified basket total. Actual prices, package sizes, taxes, and any fees must be checked during product selection to keep checkout under $100.",
+        "Favor economical package sizes and compare unit prices, especially for tortillas, canned goods, and cupcakes."
+      ]
+    },
+    "error": null
+  },
+  {
+    "case_id": 13,
+    "category": "trip",
+    "user_request": "Plan food for a 3-day camping trip for 2 adults and 3 children, no refrigerator, portable stove, $120 budget.",
+    "plan": {
+      "goal": "Plan three days of practical camping meals and snacks for 2 adults and 3 children, using a portable stove and no refrigerator, with a $120 grocery budget target.",
+      "servings": null,
+      "assumed_servings": 4,
+      "ingredients_inferred": true,
+      "budget": 120.0,
+      "exclude_items": [],
+      "preferences": [],
+      "items": [
+        {
+          "name": "Old-fashioned oats",
+          "quantity": 16.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "old fashioned oats"
+          ],
+          "intent": "Breakfast on days 1 and 3.",
+          "required_attributes": [],
+          "usage_notes": "Use about 8 oz dry oats per breakfast; prepare with water."
+        },
+        {
+          "name": "Raisins",
+          "quantity": 6.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "raisins"
+          ],
+          "intent": "Sweeten both oatmeal breakfasts without refrigerated ingredients.",
+          "required_attributes": [],
+          "usage_notes": "Use about 3 oz per oatmeal breakfast."
+        },
+        {
+          "name": "Peanut butter",
+          "quantity": 16.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "creamy peanut butter"
+          ],
+          "intent": "Sandwiches, breakfast toast, and additional snack portions.",
+          "required_attributes": [
+            "No refrigeration required before or after opening"
+          ],
+          "usage_notes": "Verify storage instructions; use clean utensils and keep tightly closed."
+        },
+        {
+          "name": "Sandwich bread",
+          "quantity": 1.0,
+          "unit": "loaf",
+          "source": "inferred",
+          "search_queries": [
+            "sandwich bread 20 slices"
+          ],
+          "intent": "Day 1 sandwiches and day 2 breakfast.",
+          "required_attributes": [
+            "At least 20 slices"
+          ],
+          "usage_notes": "Allocate 10 slices to each meal. Serve untoasted if the stove setup cannot toast safely."
+        },
+        {
+          "name": "Bananas",
+          "quantity": 10.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "bananas"
+          ],
+          "intent": "Fruit for day 1 lunch and day 2 breakfast.",
+          "required_attributes": [],
+          "usage_notes": "Plan one per person at each meal; choose some firmer fruit for day 2."
+        },
+        {
+          "name": "Apples",
+          "quantity": 10.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "apples bag"
+          ],
+          "intent": "Portable snacks across the trip.",
+          "required_attributes": [],
+          "usage_notes": "Keep whole until eaten; wash with potable water."
+        },
+        {
+          "name": "Flour tortillas",
+          "quantity": 10.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "flour tortillas medium"
+          ],
+          "intent": "Tuna wraps on day 2 and chickpea wraps on day 3.",
+          "required_attributes": [
+            "No refrigeration required before opening",
+            "Storage instructions permit unrefrigerated use through day 3 after opening"
+          ],
+          "usage_notes": "Allocate five tortillas per lunch; keep the package closed between meals."
+        },
+        {
+          "name": "Canned tuna",
+          "quantity": 10.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "canned tuna 5 oz"
+          ],
+          "intent": "Protein for day 2 lunch wraps.",
+          "required_attributes": [
+            "Shelf stable before opening"
+          ],
+          "usage_notes": "Prefer two 5 oz cans; open at lunch and consume all immediately."
+        },
+        {
+          "name": "Canned chickpeas",
+          "quantity": 45.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "canned chickpeas 15 oz"
+          ],
+          "intent": "Add protein to pasta and make mashed chickpea wraps.",
+          "required_attributes": [
+            "Shelf stable before opening"
+          ],
+          "usage_notes": "Plan three 15 oz cans: one for day 1 dinner and two for day 3 lunch. Drain and consume each opened can at that meal."
+        },
+        {
+          "name": "Carrots",
+          "quantity": 2.0,
+          "unit": "lb",
+          "source": "inferred",
+          "search_queries": [
+            "whole carrots"
+          ],
+          "intent": "Vegetables for both wrap lunches and day 3 dinner.",
+          "required_attributes": [
+            "Whole, not pre-cut"
+          ],
+          "usage_notes": "Allocate 0.5 lb to each wrap lunch and 1 lb to day 3 dinner. Store shaded and cool; wash and cut immediately before use."
+        },
+        {
+          "name": "Crackers",
+          "quantity": 16.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "whole wheat crackers",
+            "saltine crackers"
+          ],
+          "intent": "Snacks and extra food alongside lighter lunches.",
+          "required_attributes": [],
+          "usage_notes": "Divide across three days; pair with peanut butter as desired."
+        },
+        {
+          "name": "Dry pasta",
+          "quantity": 12.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "small pasta elbows"
+          ],
+          "intent": "Day 1 dinner.",
+          "required_attributes": [],
+          "usage_notes": "Small shapes simplify stove cooking. Cook the full planned amount at dinner."
+        },
+        {
+          "name": "Pasta sauce",
+          "quantity": 24.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "tomato pasta sauce 24 oz"
+          ],
+          "intent": "Sauce for day 1 pasta and chickpeas.",
+          "required_attributes": [
+            "Shelf stable before opening"
+          ],
+          "usage_notes": "Open at dinner and use the entire container."
+        },
+        {
+          "name": "Instant rice",
+          "quantity": 24.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "instant white rice"
+          ],
+          "intent": "Quick-cooking base for dinners on days 2 and 3.",
+          "required_attributes": [],
+          "usage_notes": "Allocate 12 oz dry rice to each dinner; follow package water instructions."
+        },
+        {
+          "name": "Canned black beans",
+          "quantity": 30.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "canned black beans 15 oz"
+          ],
+          "intent": "Protein for day 2 rice bowls.",
+          "required_attributes": [
+            "Shelf stable before opening"
+          ],
+          "usage_notes": "Plan two 15 oz cans; heat and consume both at dinner."
+        },
+        {
+          "name": "Canned corn",
+          "quantity": 15.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "canned whole kernel corn"
+          ],
+          "intent": "Vegetable for day 2 rice bowls.",
+          "required_attributes": [
+            "Shelf stable before opening"
+          ],
+          "usage_notes": "Use the entire can at dinner."
+        },
+        {
+          "name": "Canned chicken",
+          "quantity": 12.5,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "canned chicken breast 12.5 oz"
+          ],
+          "intent": "Protein for day 3 chicken, carrot, and rice skillet.",
+          "required_attributes": [
+            "Shelf stable before opening",
+            "Fully cooked"
+          ],
+          "usage_notes": "Open immediately before cooking and consume the entire can at dinner."
+        },
+        {
+          "name": "Olive oil",
+          "quantity": 4.0,
+          "unit": "fl oz",
+          "source": "inferred",
+          "search_queries": [
+            "small bottle olive oil"
+          ],
+          "intent": "Cooking dinners and moistening tuna and mashed chickpea fillings.",
+          "required_attributes": [],
+          "usage_notes": "Total estimated use across the trip; a larger retail bottle may be necessary."
+        },
+        {
+          "name": "All-purpose seasoning",
+          "quantity": 1.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "all purpose seasoning"
+          ],
+          "intent": "Season rice dishes, pasta, and wrap fillings.",
+          "required_attributes": [],
+          "usage_notes": "A salt-containing blend avoids needing separate salt; season to taste."
+        },
+        {
+          "name": "Drinking water",
+          "quantity": 12.0,
+          "unit": "gallon",
+          "source": "inferred",
+          "search_queries": [
+            "drinking water gallon"
+          ],
+          "intent": "Baseline drinking and cooking supply for five people over three days.",
+          "required_attributes": [
+            "Potable"
+          ],
+          "usage_notes": "About 45 liters total. Increase for heat, strenuous activity, or additional washing needs; confirm a reliable refill source."
+        }
+      ],
+      "context": {
+        "purpose": "3-day family camping trip",
+        "adults": 2,
+        "children": 3,
+        "days": 3,
+        "meals_per_day": 3,
+        "refrigeration_available": false,
+        "cooking_equipment": [
+          "Portable stove"
+        ],
+        "notes": [
+          "Plan includes nine shared meals plus apples, crackers, and extra peanut butter for snacks.",
+          "Packaged foods must have suitable storage instructions; shelf stability is a selection requirement, not a verified product claim.",
+          "Open canned foods and sauce only at the meal where the entire contents will be consumed. Do not save cooked rice, pasta, meat, beans, or other perishable leftovers without refrigeration.",
+          "Store food and water shaded from heat and follow campsite wildlife-storage rules.",
+          "Bring stove fuel, a pot with lid, stirring spoon, can opener, knife, cutting board, utensils, handwashing supplies, and reusable water containers. These supplies are not included in the grocery budget.",
+          "If sustained heat prevents safe storage of whole produce, arrange a resupply or substitute suitable shelf-stable produce before departure."
+        ]
+      },
+      "meals": [
+        {
+          "day": 1,
+          "meal_type": "breakfast",
+          "dish": "Water-cooked oatmeal with raisins",
+          "servings": 5
+        },
+        {
+          "day": 1,
+          "meal_type": "lunch",
+          "dish": "Peanut butter and banana sandwiches",
+          "servings": 5
+        },
+        {
+          "day": 1,
+          "meal_type": "dinner",
+          "dish": "Pasta with tomato sauce and chickpeas",
+          "servings": 5
+        },
+        {
+          "day": 2,
+          "meal_type": "breakfast",
+          "dish": "Peanut butter bread or toast with bananas",
+          "servings": 5
+        },
+        {
+          "day": 2,
+          "meal_type": "lunch",
+          "dish": "Tuna wraps with carrot sticks and crackers",
+          "servings": 5
+        },
+        {
+          "day": 2,
+          "meal_type": "dinner",
+          "dish": "Seasoned black bean, corn, and rice bowls",
+          "servings": 5
+        },
+        {
+          "day": 3,
+          "meal_type": "breakfast",
+          "dish": "Water-cooked oatmeal with raisins",
+          "servings": 5
+        },
+        {
+          "day": 3,
+          "meal_type": "lunch",
+          "dish": "Mashed chickpea wraps with carrot sticks",
+          "servings": 5
+        },
+        {
+          "day": 3,
+          "meal_type": "dinner",
+          "dish": "Chicken, carrot, and rice skillet",
+          "servings": 5
+        }
+      ],
+      "assumptions": [
+        "Assume all three days require breakfast, lunch, and dinner.",
+        "Children's ages and appetites are unknown. Quantities use approximately 0.6 adult portions per child, or 3.8 adult-equivalent portions per meal, rounded to 4 for planning. Each meal is shared among all five people.",
+        "Older children, teenagers, or strenuous hiking may require substantially more food.",
+        "No dietary restrictions were stated; the plan includes peanuts, wheat, and fish without treating them as universally suitable.",
+        "A pot, lid, basic utensils, and enough stove fuel are assumed available in addition to the stated portable stove.",
+        "No pantry ingredients are assumed available; oil and seasoning are included.",
+        "Quantities are estimated total needs. Actual package sizes and slice counts must be checked during product selection.",
+        "The $120 budget includes the listed food and water but excludes camping equipment and fuel. It is a target, not a verified basket total; actual prices and package sizes require retrieval.",
+        "Choose economical options where available. No exact price, availability, or budget compliance has been verified.",
+        "Water needs vary with weather and activity. The listed amount is a starting supply, not a guarantee of sufficiency; additional potable water may be needed."
+      ]
+    },
+    "error": null
+  },
+  {
+    "case_id": 14,
+    "category": "trip",
+    "user_request": "Give me car snacks for 4 people on an 8-hour road trip without refrigeration.",
+    "plan": {
+      "goal": "Provide easy-to-eat, unrefrigerated car snacks for 4 people during an 8-hour road trip.",
+      "servings": null,
+      "assumed_servings": 4,
+      "ingredients_inferred": true,
+      "budget": null,
+      "exclude_items": [],
+      "preferences": [
+        "No refrigeration",
+        "Car-friendly snacks"
+      ],
+      "items": [
+        {
+          "name": "Trail mix",
+          "quantity": 8.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "trail mix resealable"
+          ],
+          "intent": "Filling snack; allow approximately 2 oz per person.",
+          "required_attributes": [
+            "No refrigeration required before opening"
+          ],
+          "usage_notes": "Divide into four portions before departure. Nuts are included as a planning assumption, not an allergy-safe choice."
+        },
+        {
+          "name": "Clementines",
+          "quantity": 8.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "clementines",
+            "mandarin oranges fresh"
+          ],
+          "intent": "Whole fruit snack; allow two per person.",
+          "required_attributes": [
+            "Whole, uncut fruit"
+          ],
+          "usage_notes": "Keep out of direct sunlight and bring a bag for peels."
+        },
+        {
+          "name": "Pretzels",
+          "quantity": 8.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "mini pretzels"
+          ],
+          "intent": "Low-mess savory snack; allow approximately 2 oz per person.",
+          "required_attributes": [
+            "No refrigeration required before opening"
+          ],
+          "usage_notes": "Portion into reusable containers or bags for easy sharing."
+        },
+        {
+          "name": "Granola bars",
+          "quantity": 4.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "granola bars uncoated"
+          ],
+          "intent": "One individually wrapped bar per person; prefer uncoated bars to reduce melting.",
+          "required_attributes": [
+            "No refrigeration required before opening"
+          ],
+          "usage_notes": "Choose bars without chocolate or yogurt coatings for less mess in a warm car."
+        },
+        {
+          "name": "Apples",
+          "quantity": 4.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "fresh apples"
+          ],
+          "intent": "One sturdy whole-fruit snack per person.",
+          "required_attributes": [
+            "Whole, uncut fruit"
+          ],
+          "usage_notes": "Wash and dry before departure; leave whole rather than slicing."
+        },
+        {
+          "name": "Drinking water",
+          "quantity": 128.0,
+          "unit": "fl oz",
+          "source": "inferred",
+          "search_queries": [
+            "bottled drinking water"
+          ],
+          "intent": "Provide approximately 32 fl oz per person for the drive.",
+          "required_attributes": [
+            "No refrigeration required"
+          ],
+          "usage_notes": "A starting allowance, not a maximum; bring more or plan refills for hot weather or individual needs."
+        }
+      ],
+      "context": {
+        "purpose": "Snacks for an 8-hour road trip",
+        "adults": null,
+        "children": null,
+        "days": 1,
+        "meals_per_day": null,
+        "refrigeration_available": false,
+        "cooking_equipment": [],
+        "notes": [
+          "Group size is 4; ages were not specified.",
+          "Choose shelf-stable packaged snacks and whole fruit.",
+          "Keep food and water away from direct sunlight; avoid leaving them in a parked, overheated car.",
+          "Validate storage instructions on actual packaged products before purchasing."
+        ]
+      },
+      "meals": [
+        {
+          "day": 1,
+          "meal_type": "Snack",
+          "dish": "Trail mix and clementines",
+          "servings": 4
+        },
+        {
+          "day": 1,
+          "meal_type": "Snack",
+          "dish": "Pretzels and apples",
+          "servings": 4
+        },
+        {
+          "day": 1,
+          "meal_type": "Snack",
+          "dish": "Granola bars",
+          "servings": 4
+        }
+      ],
+      "assumptions": [
+        "Plan three flexible snack rounds for four people, not full meals.",
+        "Quantities are shared snack allowances, not an assumption that children need adult meal portions; adjust once ages and appetites are known.",
+        "No dietary restrictions or allergies were specified. Trail mix and bars may contain common allergens; check labels if anyone has restrictions.",
+        "Quantities are planning totals; available package sizes must be checked during product selection."
+      ]
+    },
+    "error": null
+  },
+  {
+    "case_id": 15,
+    "category": "trip",
+    "user_request": "Plan simple shelf-stable breakfasts and lunches for a 2-day hiking trip for 3 people.",
+    "plan": {
+      "goal": "Plan simple, no-cook, shelf-stable breakfasts and lunches for 3 people on a 2-day hiking trip.",
+      "servings": 3,
+      "assumed_servings": null,
+      "ingredients_inferred": true,
+      "budget": null,
+      "exclude_items": [],
+      "preferences": [
+        "Simple meals",
+        "Shelf-stable foods"
+      ],
+      "items": [
+        {
+          "name": "Granola",
+          "quantity": 9.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "granola"
+          ],
+          "intent": "Day 1 breakfast, approximately 3 oz per person.",
+          "required_attributes": [
+            "No refrigeration required before opening"
+          ],
+          "usage_notes": "Divide into three portions before departure."
+        },
+        {
+          "name": "Shelf-stable milk",
+          "quantity": 24.0,
+          "unit": "fl oz",
+          "source": "inferred",
+          "search_queries": [
+            "shelf stable milk single serve",
+            "UHT milk 8 oz"
+          ],
+          "intent": "Single-serving milk for Day 1 granola.",
+          "required_attributes": [
+            "No refrigeration required before opening",
+            "Single-serving containers"
+          ],
+          "usage_notes": "Plan for three approximately 8 fl oz containers. Open at breakfast and consume immediately."
+        },
+        {
+          "name": "Flour tortillas",
+          "quantity": 9.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "flour tortillas medium"
+          ],
+          "intent": "Six tortillas for tuna wraps and three for peanut butter breakfast wraps.",
+          "required_attributes": [
+            "Suitable for storage without refrigeration throughout the trip according to package instructions"
+          ],
+          "usage_notes": "Use two per person at Day 1 lunch and one per person at Day 2 breakfast. Keep sealed between meals."
+        },
+        {
+          "name": "Peanut butter packets",
+          "quantity": 6.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "peanut butter squeeze packets"
+          ],
+          "intent": "Day 2 breakfast wraps, approximately 2 oz per person.",
+          "required_attributes": [
+            "No refrigeration required before opening",
+            "Single-use portions"
+          ],
+          "usage_notes": "Choose packets totaling approximately 6 oz; finish opened packets at breakfast."
+        },
+        {
+          "name": "Raisins",
+          "quantity": 6.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "raisins snack boxes",
+            "seedless raisins"
+          ],
+          "intent": "Fruit for Day 2 breakfast and lunch.",
+          "required_attributes": [
+            "Suitable for storage without refrigeration throughout the trip according to package instructions"
+          ],
+          "usage_notes": "Allow 1 oz per person at each Day 2 meal."
+        },
+        {
+          "name": "Ready-to-eat tuna pouches",
+          "quantity": 7.8,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "ready to eat tuna pouch"
+          ],
+          "intent": "Protein for Day 1 lunch wraps.",
+          "required_attributes": [
+            "No refrigeration required before opening",
+            "Ready to eat without cooking",
+            "Single-serving pouches"
+          ],
+          "usage_notes": "Planning target is three approximately 2.6 oz pouches. Open at lunch and consume completely."
+        },
+        {
+          "name": "Ready-to-eat chicken pouches",
+          "quantity": 7.8,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "ready to eat chicken pouch"
+          ],
+          "intent": "Protein for Day 2 lunch with crackers.",
+          "required_attributes": [
+            "No refrigeration required before opening",
+            "Ready to eat without cooking",
+            "Single-serving pouches"
+          ],
+          "usage_notes": "Planning target is three approximately 2.6 oz pouches. Open at lunch and consume completely."
+        },
+        {
+          "name": "Whole-grain crackers",
+          "quantity": 6.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "whole grain crackers"
+          ],
+          "intent": "Day 2 lunch, approximately 2 oz per person.",
+          "required_attributes": [
+            "No refrigeration required before opening"
+          ],
+          "usage_notes": "Pack in a rigid lightweight container to reduce crushing."
+        },
+        {
+          "name": "Mustard packets",
+          "quantity": 6.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "mustard packets"
+          ],
+          "intent": "Season tuna wraps and chicken without refrigerated condiments.",
+          "required_attributes": [
+            "No refrigeration required before opening",
+            "Single-use packets"
+          ],
+          "usage_notes": "Allow one packet per person at each lunch; discard any opened leftovers."
+        }
+      ],
+      "context": {
+        "purpose": "2-day hiking trip with breakfasts and lunches for 3 people",
+        "adults": null,
+        "children": null,
+        "days": 2,
+        "meals_per_day": 2,
+        "refrigeration_available": false,
+        "cooking_equipment": [],
+        "notes": [
+          "No stove or cooking is needed; bring bowls or cups, spoons, and a small spreading utensil.",
+          "Keep food shaded and follow package storage-temperature instructions; shelf-stable does not mean safe under unlimited heat exposure.",
+          "Pack out wrappers, pouches, and food waste.",
+          "Drinking water, dinners, and additional hiking snacks are outside this breakfast-and-lunch plan."
+        ]
+      },
+      "meals": [
+        {
+          "day": 1,
+          "meal_type": "breakfast",
+          "dish": "Granola with individual cartons of shelf-stable milk",
+          "servings": 3
+        },
+        {
+          "day": 1,
+          "meal_type": "lunch",
+          "dish": "Tuna-and-mustard tortilla wraps, two per person",
+          "servings": 3
+        },
+        {
+          "day": 2,
+          "meal_type": "breakfast",
+          "dish": "Peanut butter and raisin tortilla wraps",
+          "servings": 3
+        },
+        {
+          "day": 2,
+          "meal_type": "lunch",
+          "dish": "Ready-to-eat chicken with mustard, whole-grain crackers, and raisins",
+          "servings": 3
+        }
+      ],
+      "assumptions": [
+        "The ages of the 3 hikers were not specified; quantities assume three adult-sized appetites. Adjust portions if children are included.",
+        "Both breakfast and lunch are needed on each of the 2 days, for 12 individual meal portions total.",
+        "No refrigeration or cooking equipment is assumed available.",
+        "No dietary restrictions were provided.",
+        "All shelf-stability and storage requirements must be verified against actual product labels before purchase, including tortilla storage after opening.",
+        "Milk carton and protein pouch sizes are planning estimates, not verified product listings; final package selection may change purchased totals.",
+        "Opened milk, tuna, chicken, and condiment portions will be consumed immediately, with no perishable leftovers kept.",
+        "These meals are not a complete hiking-day calorie or hydration plan; strenuous hiking may require substantial additional food and water."
+      ]
+    },
+    "error": null
+  },
+  {
+    "case_id": 16,
+    "category": "trip",
+    "user_request": "Find food for a hotel stay for 2 adults for 3 days with only a kettle, no fridge.",
+    "plan": {
+      "goal": "Plan food for 2 adults during a 3-day hotel stay using only a kettle and no refrigerator.",
+      "servings": null,
+      "assumed_servings": 2,
+      "ingredients_inferred": true,
+      "budget": null,
+      "exclude_items": [],
+      "preferences": [
+        "Meals suitable for preparation with only a kettle",
+        "No refrigerator available"
+      ],
+      "items": [
+        {
+          "name": "Instant oatmeal",
+          "quantity": 8.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "instant oatmeal packets"
+          ],
+          "intent": "Four breakfast portions across days 1 and 3.",
+          "required_attributes": [
+            "No refrigeration required before opening",
+            "Can be prepared by adding boiling water without simmering or microwaving"
+          ],
+          "usage_notes": "Allow approximately 2 oz dry oatmeal per adult per breakfast; packet counts depend on package size."
+        },
+        {
+          "name": "Bananas",
+          "quantity": 6.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "bananas"
+          ],
+          "intent": "Fruit for two oatmeal breakfasts and the day 1 lunch.",
+          "required_attributes": [],
+          "usage_notes": "Store whole at room temperature and select a mix of ripeness levels."
+        },
+        {
+          "name": "Breakfast cereal",
+          "quantity": 4.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "breakfast cereal individual cups"
+          ],
+          "intent": "Two breakfast portions on day 2.",
+          "required_attributes": [
+            "No refrigeration required before opening"
+          ],
+          "usage_notes": "Estimate 2 oz per adult; keep remaining dry cereal sealed."
+        },
+        {
+          "name": "Shelf-stable milk in individual cartons",
+          "quantity": 16.0,
+          "unit": "fl oz",
+          "source": "inferred",
+          "search_queries": [
+            "shelf stable milk 8 oz cartons"
+          ],
+          "intent": "Milk for the day 2 cereal breakfast.",
+          "required_attributes": [
+            "No refrigeration required before opening",
+            "Individual portions suitable for immediate consumption"
+          ],
+          "usage_notes": "Plan for two 8 fl oz cartons. Open at breakfast and consume immediately; do not keep opened leftovers."
+        },
+        {
+          "name": "Flour tortillas",
+          "quantity": 8.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "flour tortillas"
+          ],
+          "intent": "Peanut butter wraps on day 1 and chicken wraps on day 3.",
+          "required_attributes": [
+            "Suitable for room-temperature storage throughout the stay, including after opening",
+            "Ready to eat without heating"
+          ],
+          "usage_notes": "Allow two tortillas per adult at each wrap lunch. Verify storage directions and reseal between meals."
+        },
+        {
+          "name": "Peanut butter",
+          "quantity": 4.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "peanut butter squeeze packs",
+            "peanut butter small jar"
+          ],
+          "intent": "Filling for four day 1 lunch wraps.",
+          "required_attributes": [
+            "No refrigeration required before opening",
+            "Suitable for room-temperature storage after opening"
+          ],
+          "usage_notes": "Estimate 2 oz per adult."
+        },
+        {
+          "name": "Ready-to-eat tuna pouches",
+          "quantity": 20.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "ready to eat tuna pouch"
+          ],
+          "intent": "Protein for day 2 lunch and day 3 dinner.",
+          "required_attributes": [
+            "No refrigeration required before opening",
+            "Fully cooked and ready to eat",
+            "No can opener required"
+          ],
+          "usage_notes": "Allocate 10 oz to each meal for two adults. Choose pouch sizes that can be finished at each meal and discard opened leftovers."
+        },
+        {
+          "name": "Crackers",
+          "quantity": 4.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "whole grain crackers"
+          ],
+          "intent": "Accompaniment to tuna at day 2 lunch.",
+          "required_attributes": [
+            "No refrigeration required before opening"
+          ],
+          "usage_notes": "Allow approximately 2 oz per adult."
+        },
+        {
+          "name": "Apples",
+          "quantity": 4.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "apples"
+          ],
+          "intent": "Fruit with lunches on days 2 and 3.",
+          "required_attributes": [],
+          "usage_notes": "Store whole at room temperature and wash before eating."
+        },
+        {
+          "name": "Ready-to-eat chicken pouches",
+          "quantity": 20.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "fully cooked chicken pouch"
+          ],
+          "intent": "Protein for day 2 noodle bowls and day 3 wraps.",
+          "required_attributes": [
+            "No refrigeration required before opening",
+            "Fully cooked and ready to eat",
+            "No can opener required"
+          ],
+          "usage_notes": "Allocate 10 oz per meal for two adults. Open only what will be consumed immediately."
+        },
+        {
+          "name": "Instant couscous",
+          "quantity": 12.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "instant couscous"
+          ],
+          "intent": "Base for dinners on days 1 and 3.",
+          "required_attributes": [
+            "No refrigeration required before opening",
+            "Can be prepared by adding boiling water and standing covered without simmering"
+          ],
+          "usage_notes": "Use 6 oz dry couscous per dinner for two adults. Verify preparation instructions; avoid varieties requiring stovetop cooking."
+        },
+        {
+          "name": "Ready-to-eat chickpeas in a pull-tab can",
+          "quantity": 15.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "chickpeas pull tab can"
+          ],
+          "intent": "Protein for the day 1 couscous dinner.",
+          "required_attributes": [
+            "No refrigeration required before opening",
+            "Fully cooked and ready to eat",
+            "Pull-tab opening"
+          ],
+          "usage_notes": "Quantity refers to labeled net weight before draining. Use the entire can at dinner."
+        },
+        {
+          "name": "Instant rice noodles",
+          "quantity": 6.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "rice noodle soup bowl just add boiling water",
+            "instant rice noodles hot water"
+          ],
+          "intent": "Base for two chicken noodle bowls on day 2.",
+          "required_attributes": [
+            "No refrigeration required before opening",
+            "Can be prepared with boiling water alone without simmering or microwaving"
+          ],
+          "usage_notes": "Allow approximately 3 oz dry noodles per adult. Check preparation instructions before selection."
+        },
+        {
+          "name": "Freeze-dried vegetables",
+          "quantity": 1.5,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "freeze dried vegetables ready to eat"
+          ],
+          "intent": "Vegetables for all three dinners.",
+          "required_attributes": [
+            "No refrigeration required before opening",
+            "Ready to eat or suitable for rehydration with hot water alone",
+            "No cooking required for safety"
+          ],
+          "usage_notes": "Use approximately 0.5 oz dry vegetables per dinner for two adults. Avoid dehydrated vegetables that require simmering."
+        },
+        {
+          "name": "Olive oil",
+          "quantity": 2.0,
+          "unit": "fl oz",
+          "source": "inferred",
+          "search_queries": [
+            "olive oil travel packets",
+            "small olive oil bottle"
+          ],
+          "intent": "Dress the two couscous dinners.",
+          "required_attributes": [
+            "Suitable for room-temperature storage"
+          ],
+          "usage_notes": "Use approximately 1 fl oz per two-person couscous dinner."
+        },
+        {
+          "name": "All-purpose seasoning",
+          "quantity": 0.5,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "all purpose seasoning small container"
+          ],
+          "intent": "Season couscous, noodles, and chicken wraps.",
+          "required_attributes": [
+            "Suitable for room-temperature storage"
+          ],
+          "usage_notes": "Use to taste; reduce added seasoning if noodles include a seasoning packet."
+        },
+        {
+          "name": "Mixed nuts",
+          "quantity": 6.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "mixed nuts snack packs"
+          ],
+          "intent": "Daily snacks for two adults.",
+          "required_attributes": [
+            "No refrigeration required before opening"
+          ],
+          "usage_notes": "Allow 1 oz per adult per day."
+        }
+      ],
+      "context": {
+        "purpose": "Three-day hotel food plan",
+        "adults": 2,
+        "children": null,
+        "days": 3,
+        "meals_per_day": 3,
+        "refrigeration_available": false,
+        "cooking_equipment": [
+          "Kettle"
+        ],
+        "notes": [
+          "Boil only water in the kettle; prepare food in separate heat-safe bowls or containers.",
+          "Verify actual product labels for storage and preparation requirements before purchase.",
+          "Open perishable shelf-stable foods only at mealtime and consume immediately; do not save opened milk, meat, fish, or chickpeas without refrigeration.",
+          "Heat-safe bowls or mugs, covers, spoons, a fork, and access to potable water are needed."
+        ]
+      },
+      "meals": [
+        {
+          "day": 1,
+          "meal_type": "breakfast",
+          "dish": "Instant oatmeal with bananas",
+          "servings": 2
+        },
+        {
+          "day": 1,
+          "meal_type": "lunch",
+          "dish": "Peanut butter wraps with bananas",
+          "servings": 2
+        },
+        {
+          "day": 1,
+          "meal_type": "dinner",
+          "dish": "Chickpea couscous bowls with vegetables, olive oil, and seasoning",
+          "servings": 2
+        },
+        {
+          "day": 2,
+          "meal_type": "breakfast",
+          "dish": "Cereal with individual shelf-stable milk cartons",
+          "servings": 2
+        },
+        {
+          "day": 2,
+          "meal_type": "lunch",
+          "dish": "Tuna with crackers and apples",
+          "servings": 2
+        },
+        {
+          "day": 2,
+          "meal_type": "dinner",
+          "dish": "Hot-water rice noodle bowls with ready-to-eat chicken and vegetables",
+          "servings": 2
+        },
+        {
+          "day": 3,
+          "meal_type": "breakfast",
+          "dish": "Instant oatmeal with bananas",
+          "servings": 2
+        },
+        {
+          "day": 3,
+          "meal_type": "lunch",
+          "dish": "Seasoned chicken wraps with apples",
+          "servings": 2
+        },
+        {
+          "day": 3,
+          "meal_type": "dinner",
+          "dish": "Tuna couscous bowls with vegetables, olive oil, and seasoning",
+          "servings": 2
+        }
+      ],
+      "assumptions": [
+        "The stay includes three full days of food: breakfast, lunch, and dinner for both adults, plus one small daily snack each.",
+        "Each meal is planned as two adult portions; appetite and energy needs may require adjustments.",
+        "No dietary restrictions or budget were specified.",
+        "Basic eating utensils, heat-safe bowls, and potable water are available or will be obtained separately.",
+        "All packaged foods must be verified as suitable for the stated storage and preparation conditions; shelf stability is a selection requirement, not a verified product claim.",
+        "Listed quantities are estimated total food requirements. Actual package sizes and purchase quantities will be determined after product retrieval.",
+        "Fresh fruit can be kept whole at normal indoor room temperature for the short stay, away from heat and direct sunlight."
+      ]
+    },
+    "error": null
+  },
+  {
+    "case_id": 17,
+    "category": "constraints",
+    "user_request": "Plan vegan dinners for 4 with no peanuts, under $45.",
+    "plan": {
+      "goal": "Plan three vegan dinners for 4 people, with no peanuts, targeting a total grocery cost under $45.",
+      "servings": 4,
+      "assumed_servings": null,
+      "ingredients_inferred": true,
+      "budget": 45.0,
+      "exclude_items": [
+        "peanuts"
+      ],
+      "preferences": [
+        "vegan"
+      ],
+      "items": [
+        {
+          "name": "Dry rice",
+          "quantity": 1.5,
+          "unit": "lb",
+          "source": "inferred",
+          "search_queries": [
+            "long grain rice"
+          ],
+          "intent": "Serve with black bean chili and lentil curry.",
+          "required_attributes": [
+            "vegan",
+            "no peanuts"
+          ],
+          "usage_notes": "Use approximately 12 oz dry rice for each of the two dinners."
+        },
+        {
+          "name": "Canned black beans",
+          "quantity": 30.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "canned black beans"
+          ],
+          "intent": "Protein base for the chili.",
+          "required_attributes": [
+            "vegan",
+            "no peanuts"
+          ],
+          "usage_notes": "Approximately two 15 oz cans; drain and rinse."
+        },
+        {
+          "name": "Canned chickpeas",
+          "quantity": 30.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "canned chickpeas",
+            "canned garbanzo beans"
+          ],
+          "intent": "Add protein and texture to the pasta.",
+          "required_attributes": [
+            "vegan",
+            "no peanuts"
+          ],
+          "usage_notes": "Approximately two 15 oz cans; drain and rinse."
+        },
+        {
+          "name": "Dry lentils",
+          "quantity": 1.0,
+          "unit": "lb",
+          "source": "inferred",
+          "search_queries": [
+            "dry red lentils"
+          ],
+          "intent": "Protein base for the carrot and lentil curry.",
+          "required_attributes": [
+            "vegan",
+            "no peanuts"
+          ],
+          "usage_notes": "Use the full pound for four hearty portions."
+        },
+        {
+          "name": "Dry pasta",
+          "quantity": 16.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "egg free penne",
+            "egg free rotini"
+          ],
+          "intent": "Base for chickpea, spinach, and tomato pasta.",
+          "required_attributes": [
+            "vegan",
+            "no peanuts"
+          ],
+          "usage_notes": "Use the full package for four servings."
+        },
+        {
+          "name": "Canned crushed tomatoes",
+          "quantity": 56.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "canned crushed tomatoes"
+          ],
+          "intent": "Shared base for the chili and pasta sauce.",
+          "required_attributes": [
+            "vegan",
+            "no peanuts"
+          ],
+          "usage_notes": "Use 28 oz in each dish."
+        },
+        {
+          "name": "Frozen spinach",
+          "quantity": 12.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "plain frozen chopped spinach"
+          ],
+          "intent": "Vegetable addition to the chickpea pasta.",
+          "required_attributes": [
+            "vegan",
+            "no peanuts"
+          ],
+          "usage_notes": "Stir into the tomato sauce and cook thoroughly."
+        },
+        {
+          "name": "Onions",
+          "quantity": 3.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "yellow onions"
+          ],
+          "intent": "Aromatic base for all three dinners.",
+          "required_attributes": [
+            "vegan",
+            "no peanuts"
+          ],
+          "usage_notes": "Use one medium onion per dinner."
+        },
+        {
+          "name": "Carrots",
+          "quantity": 1.0,
+          "unit": "lb",
+          "source": "inferred",
+          "search_queries": [
+            "whole carrots"
+          ],
+          "intent": "Add vegetables and sweetness to the lentil curry.",
+          "required_attributes": [
+            "vegan",
+            "no peanuts"
+          ],
+          "usage_notes": "Dice and simmer with the lentils."
+        },
+        {
+          "name": "Garlic",
+          "quantity": 1.0,
+          "unit": "bulb",
+          "source": "inferred",
+          "search_queries": [
+            "fresh garlic bulb"
+          ],
+          "intent": "Season all three dinners.",
+          "required_attributes": [
+            "vegan",
+            "no peanuts"
+          ],
+          "usage_notes": "Divide the usable cloves among the meals."
+        },
+        {
+          "name": "Canola oil",
+          "quantity": 3.0,
+          "unit": "fl oz",
+          "source": "inferred",
+          "search_queries": [
+            "canola oil"
+          ],
+          "intent": "Saut\u00e9 vegetables for all three dinners without using peanut oil.",
+          "required_attributes": [
+            "vegan",
+            "no peanuts"
+          ],
+          "usage_notes": "Allow approximately 2 tablespoons per dinner; a retail bottle may contain more than needed."
+        },
+        {
+          "name": "Chili powder",
+          "quantity": 0.5,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "chili powder seasoning"
+          ],
+          "intent": "Season the black bean chili.",
+          "required_attributes": [
+            "vegan",
+            "no peanuts"
+          ],
+          "usage_notes": "Add gradually to taste."
+        },
+        {
+          "name": "Curry powder",
+          "quantity": 0.5,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "curry powder"
+          ],
+          "intent": "Season the lentil and carrot curry.",
+          "required_attributes": [
+            "vegan",
+            "no peanuts"
+          ],
+          "usage_notes": "Check the seasoning blend's ingredients and allergen information."
+        },
+        {
+          "name": "Salt",
+          "quantity": 0.5,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "table salt"
+          ],
+          "intent": "Season the dinners and cooking water.",
+          "required_attributes": [
+            "vegan",
+            "no peanuts"
+          ],
+          "usage_notes": "Estimated total use; adjust to taste."
+        }
+      ],
+      "context": {
+        "purpose": "Budget-conscious vegan dinner planning",
+        "adults": null,
+        "children": null,
+        "days": 3,
+        "meals_per_day": 1,
+        "refrigeration_available": null,
+        "cooking_equipment": [],
+        "notes": [
+          "Only dinners are included.",
+          "The number of dinners was not specified; this plan provides three.",
+          "Assumes access to a stovetop, pots, a skillet, and freezer storage for the spinach until cooking.",
+          "Use water for the curry and to adjust sauce consistency; broth is not required."
+        ]
+      },
+      "meals": [
+        {
+          "day": 1,
+          "meal_type": "dinner",
+          "dish": "Black bean and tomato chili over rice",
+          "servings": 4
+        },
+        {
+          "day": 2,
+          "meal_type": "dinner",
+          "dish": "Chickpea and spinach pasta in garlic-tomato sauce",
+          "servings": 4
+        },
+        {
+          "day": 3,
+          "meal_type": "dinner",
+          "dish": "Lentil and carrot curry over rice",
+          "servings": 4
+        }
+      ],
+      "assumptions": [
+        "Four standard dinner portions are planned per meal; the diners' ages were not specified.",
+        "Three dinners were chosen as a practical starting point because no duration was given.",
+        "The $45 budget is treated as a target for the full grocery purchase, including oil and seasonings; actual prices and required retail package sizes must be checked before confirming the basket is under budget.",
+        "Item quantities represent total recipe needs across the three dinners; retail packages may leave leftovers.",
+        "No pantry ingredients are assumed to be on hand, except tap water.",
+        "All selected products must be verified as vegan and free of peanut ingredients; this plan does not establish allergy safety.",
+        "If the peanut restriction is allergy-related, verify allergen labeling and relevant cross-contact information rather than treating missing product metadata as evidence of safety."
+      ]
+    },
+    "error": null
+  },
+  {
+    "case_id": 18,
+    "category": "constraints",
+    "user_request": "Get ingredients for gluten-free pasta salad for six, no dairy.",
+    "plan": {
+      "goal": "Prepare gluten-free, dairy-free pasta salad for six.",
+      "servings": 6,
+      "assumed_servings": null,
+      "ingredients_inferred": true,
+      "budget": null,
+      "exclude_items": [
+        "dairy"
+      ],
+      "preferences": [
+        "gluten-free",
+        "no dairy"
+      ],
+      "items": [
+        {
+          "name": "Gluten-free short pasta",
+          "quantity": 16.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "gluten free rotini",
+            "gluten free penne"
+          ],
+          "intent": "Base for a cold pasta salad; choose a short shape.",
+          "required_attributes": [
+            "gluten free",
+            "dairy free"
+          ],
+          "usage_notes": "Cook according to package directions, rinse briefly with cool water, and drain well."
+        },
+        {
+          "name": "Canned chickpeas",
+          "quantity": 30.0,
+          "unit": "oz",
+          "source": "inferred",
+          "search_queries": [
+            "canned chickpeas",
+            "canned garbanzo beans"
+          ],
+          "intent": "Add protein and substance.",
+          "required_attributes": [
+            "gluten free",
+            "dairy free"
+          ],
+          "usage_notes": "Quantity is canned net weight before draining, approximately two 15-oz cans. Drain and rinse."
+        },
+        {
+          "name": "Cherry tomatoes",
+          "quantity": 1.0,
+          "unit": "pint",
+          "source": "inferred",
+          "search_queries": [
+            "cherry tomatoes"
+          ],
+          "intent": "Fresh vegetables for the salad.",
+          "required_attributes": [],
+          "usage_notes": "Halve before mixing."
+        },
+        {
+          "name": "Cucumber",
+          "quantity": 1.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "cucumber"
+          ],
+          "intent": "Add fresh crunch.",
+          "required_attributes": [],
+          "usage_notes": "Dice."
+        },
+        {
+          "name": "Bell pepper",
+          "quantity": 1.0,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "bell pepper"
+          ],
+          "intent": "Add sweetness and crunch.",
+          "required_attributes": [],
+          "usage_notes": "Remove seeds and dice."
+        },
+        {
+          "name": "Red onion",
+          "quantity": 0.5,
+          "unit": "count",
+          "source": "inferred",
+          "search_queries": [
+            "red onion"
+          ],
+          "intent": "Add flavor to the salad.",
+          "required_attributes": [],
+          "usage_notes": "Finely dice half a medium onion; purchasing may require one whole onion."
+        },
+        {
+          "name": "Olive oil",
+          "quantity": 3.0,
+          "unit": "fl oz",
+          "source": "inferred",
+          "search_queries": [
+            "olive oil"
+          ],
+          "intent": "Oil base for the dairy-free vinaigrette.",
+          "required_attributes": [],
+          "usage_notes": "Whisk with vinegar, mustard, and seasonings."
+        },
+        {
+          "name": "Red wine vinegar",
+          "quantity": 2.0,
+          "unit": "fl oz",
+          "source": "inferred",
+          "search_queries": [
+            "red wine vinegar"
+          ],
+          "intent": "Acidity for the vinaigrette.",
+          "required_attributes": [
+            "gluten free",
+            "dairy free"
+          ],
+          "usage_notes": "Use 4 tablespoons."
+        },
+        {
+          "name": "Dijon mustard",
+          "quantity": 2.0,
+          "unit": "tsp",
+          "source": "inferred",
+          "search_queries": [
+            "gluten free Dijon mustard"
+          ],
+          "intent": "Flavor and emulsify the vinaigrette.",
+          "required_attributes": [
+            "gluten free",
+            "dairy free"
+          ],
+          "usage_notes": "Verify the selected product meets both dietary requirements."
+        },
+        {
+          "name": "Dried oregano",
+          "quantity": 1.0,
+          "unit": "tsp",
+          "source": "inferred",
+          "search_queries": [
+            "dried oregano"
+          ],
+          "intent": "Season the vinaigrette.",
+          "required_attributes": [],
+          "usage_notes": "Mix into the dressing."
+        },
+        {
+          "name": "Salt",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "source": "inferred",
+          "search_queries": [
+            "salt"
+          ],
+          "intent": "Season the salad.",
+          "required_attributes": [],
+          "usage_notes": "Adjust to taste."
+        },
+        {
+          "name": "Ground black pepper",
+          "quantity": 0.25,
+          "unit": "tsp",
+          "source": "inferred",
+          "search_queries": [
+            "ground black pepper"
+          ],
+          "intent": "Season the salad.",
+          "required_attributes": [],
+          "usage_notes": "Mix into the dressing."
+        }
+      ],
+      "context": {
+        "purpose": "One gluten-free, dairy-free pasta salad for six.",
+        "adults": null,
+        "children": null,
+        "days": null,
+        "meals_per_day": null,
+        "refrigeration_available": null,
+        "cooking_equipment": [
+          "stovetop",
+          "pot",
+          "colander",
+          "knife",
+          "mixing bowl"
+        ],
+        "notes": [
+          "Toss cooled pasta, drained chickpeas, and chopped vegetables with the vinaigrette.",
+          "Refrigerate promptly until serving."
+        ]
+      },
+      "meals": [
+        {
+          "day": null,
+          "meal_type": "Pasta salad",
+          "dish": "Gluten-free chickpea and vegetable pasta salad with dairy-free vinaigrette",
+          "servings": 6
+        }
+      ],
+      "assumptions": [
+        "Quantities make six generous servings.",
+        "No pantry ingredients were assumed to be on hand; listed amounts are recipe requirements, not retail package sizes.",
+        "All ingredients were inferred from the requested dish.",
+        "Selected packaged products must be verified as gluten-free and dairy-free; no allergy or celiac diagnosis was assumed."
+      ]
+    },
+    "error": null
+  }
+]

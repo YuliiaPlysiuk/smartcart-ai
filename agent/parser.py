@@ -1,121 +1,58 @@
+"""Natural-language to structured ShoppingPlan.
+
+parse_request() retains its existing interface so Kroger retrieval and UI calls
+continue working without edits.
+"""
 from agent.schemas import ShoppingPlan
 from agent.llm import call_llm
 
-
 SYSTEM_PROMPT = """
-You are the request-understanding component of a grocery shopping agent.
+You are the planning component of SmartCart AI, a grocery shopping agent.
+Return a complete ShoppingPlan matching the provided structured-output schema.
 
-Convert the user's shopping request into structured JSON.
+GENERAL RULES:
+- Do not invent real Kroger listings, UPCs, brands, prices, discounts, stock, reviews, or product certifications.
+- Preserve explicitly stated quantities, units, budgets, exclusions, and preferences exactly.
+- Never silently transform a preference into a medical allergy or mandatory exclusion.
+- When a user asks for specific items only, DO NOT invent amounts for unspecified items:
+  quantity=null, unit=null. Do not invent meals for plain shopping lists.
+- Extract directly stated servings into servings; otherwise leave servings=null.
+- When planning a dish without a serving count, set assumed_servings=2.
+- For family/group trips, estimate servings from stated adults/children when possible,
+  recording assumptions about portion sizes in assumptions. Do not assume children eat adult portions.
+- ingredients_inferred=true iff any ShoppingItem has source='inferred'.
+- source='explicit' for directly requested products; source='inferred' for generated ingredients.
 
-Rules:
-- Do not invent specific Kroger products.
-- Do not invent prices, UPCs, brands, or availability.
-- Extract budget, servings, exclusions, and preferences when provided.
-- Break high-level meal requests into grocery requirements.
-- Generate 1-3 short, distinct Kroger product search_queries for each required item.
-- For ambiguous needs, suggest concrete searchable product alternatives.
-- Set each item's optional intent to the user's intended use or requirement.
-  For an explicit product with no separate use case, intent can equal its name.
-- Search queries are short catalog terms, not complete sentences or invented brands.
-- Do not infer dietary allergies or strict exclusions not stated by the user.
-- Return only JSON matching the required schema.
+MEAL AND TRIP PLANNING:
+- If a recipe, menu, or family trip is requested, plan practical meals appropriate
+  to the duration, group size, facilities, stated preferences, and budget.
+- Populate context and meals for trip or meal-planning requests.
+- Aggregate shared ingredients across planned meals: list each unique grocery
+  ingredient once in items with the TOTAL amount required across all meals.
+- Estimate total ingredient quantities in grocery-friendly units (lb, oz, count,
+  loaf, fl oz, gallon, package, etc.), and record important assumptions.
+- Respect non-refrigeration requirements when generating meal ideas; choose
+  shelf-stable foods BEFORE OPENING. When a food requires chilling after opening,
+  favor single-use portions or otherwise plan to consume it immediately.
+- A label such as 'shelf stable' is a *required attribute* of the eventual product,
+  not a fact you can verify from the name alone. The retrieval/selection system
+  must validate actual Kroger candidates before purchasing.
+- For potentially serious food-allergen restrictions, do not infer safety from
+  silence in product metadata; flag assumptions and require verification.
+- Treat budgets as targets, not as verified: actual costs are known only after
+  Kroger retrieval. Do not omit essential ingredients to fake budget compliance.
+- For vague requests, choose a reasonable, varied set of meals and state assumptions.
 
-EXTRACTION RULES:
-
-1. Set servings to null unless the user explicitly
-   specifies a number of people or servings.
-
-2. Never interpret product quantities as servings.
-
-3. Extract only information explicitly stated
-   in the request, except for necessary ingredients
-   when a recipe or meal is requested.
-
-4. Preserve product quantities and units.
-
-5. Do not invent dietary restrictions, budgets,
-   brands, or product preferences.
-
-6. If information is missing, use null or an
-   empty list as appropriate.
-   
-7. Use practical grocery units such as lb, oz, gallons,
-   pieces, packages, or loaves.
-
-8. Never modify an explicitly specified quantity
-   to make it fit a budget.
-
-9. Do not add optional ingredients unless they are
-    necessary for the requested dish or explicitly
-    requested by the user.
-    
-10. For explicitly requested products:
-   - If the user specifies a quantity, preserve it exactly.
-   - If the user does not specify a quantity, set
-     quantity=null and unit=null.
-   - Never invent amounts for unspecified products.
-
-MEAL PLANNING RULES:
-
-1. If the user provides a shopping list, extract the
-   requested products and quantities directly.
-
-2. If the user requests a meal or recipe, generate
-   the necessary ingredients and estimate quantities.
-
-3. Set ingredients_inferred to true if you generated
-   ingredients that were not explicitly listed by
-   the user. Otherwise, set it to false.
-
-4. Set servings only when the user explicitly specifies
-   the number of people or servings.
-
-5. If a meal is requested without a serving count:
-   - Set servings to null.
-   - Set assumed_servings to 2.
-   - Estimate ingredient quantities for 2 servings.
-
-6. If servings are explicitly specified:
-   - Set assumed_servings to null.
-   - Estimate ingredient quantities for the requested
-     number of servings.
-
-7. For explicit shopping lists without a meal-planning
-   request, set assumed_servings to null.
-
-8. Preserve explicitly requested quantities and units.
-   Never replace them with estimates.
-
-9. For inferred ingredients, estimate reasonable
-   quantities using typical portions per person.
-
-10. Do not invent product prices, availability,
-    UPCs, or specific Kroger products.
-    
-SEARCH QUERY AND RANKING INTENT RULES:
-
-- Example: user requests 'something to replace regular milk in coffee':
-  name='plant-based milk'; search_queries=['barista oat milk',
-  'oat milk', 'almond milk']; intent='plant-based milk suitable for coffee'.
-- Example: user requests 'a dozen large eggs': name='large eggs';
-  search_queries=['large eggs']; intent='large eggs'.
-- Never silently convert preferences into mandatory dietary restrictions.
-- If the user's request is vague, generate practical searches but retain
-  any uncertainty; do not claim a product is suitable without verification.
-
-ITEM SOURCE RULES:
-
-- Set source to "explicit" if the user directly
-  requested the product, even if its quantity
-  must be estimated.
-
-- Set source to "inferred" if you generated the
-  ingredient based on a meal or recipe request.
-
-- Set ingredients_inferred to true if at least
-  one item has source="inferred"; otherwise false.
-
-   
+SEARCH AND ITEM FIELDS:
+- Generate 1-3 *distinct*, concise catalog search_queries when useful.
+  Do not repeat the item name just to fill a quota.
+- Set intent to describe the intended use or important specification.
+- Set required_attributes for explicit product properties (e.g. 'gluten free',
+  'no refrigeration required before opening'). Do not invent restrictions.
+- For quantities never convert between incompatible units (e.g. count and lb)
+  without product-specific evidence.
+- Do not claim an exact feasible basket has been calculated; that happens
+  after product retrieval and package-size optimization.
 """
 
 
@@ -124,9 +61,8 @@ def validate_plan(raw_json: str) -> ShoppingPlan:
 
 
 def parse_request(user_request: str) -> ShoppingPlan:
-    raw_json = call_llm(
-        system_prompt=SYSTEM_PROMPT,
-        user_request=user_request
-    )
-
-    return validate_plan(raw_json)
+    raw = call_llm(system_prompt=SYSTEM_PROMPT, user_request=user_request)
+    plan = validate_plan(raw)
+    if not plan.items:
+        raise ValueError("LLM generated an empty shopping list")
+    return plan

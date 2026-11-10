@@ -17,7 +17,7 @@ from dotenv import load_dotenv
 from agent.parser import parse_request
 from app.kroger_client import KrogerClient
 from retrieval.candidate_retriever import retrieve_candidates
-from selection.basket import construct_basket, to_kroger_cart_items
+from selection.optimizer import optimize_basket, to_cart_items
 
 load_dotenv()
 st.set_page_config(page_title="SmartCart AI | Grocery Assistant", page_icon="🛒", layout="wide")
@@ -37,7 +37,7 @@ section[data-testid="stSidebar"] {background: #f6f8f4;}
 """, unsafe_allow_html=True)
 
 st.markdown("""<div class="hero"><h1>🛒 SmartCart AI</h1>
-<p>Tell us what you need. Qwen plans it, Kroger finds it, and your basket comes together.</p>
+<p>Tell us what you need. AI plans it, Kroger finds it, and your basket comes together.</p>
 </div>""", unsafe_allow_html=True)
 
 with st.sidebar:
@@ -75,10 +75,10 @@ if preview_clicked or auto_clicked:
     else:
         try:
             with st.status("Building your shopping basket...", expanded=True) as progress:
-                st.write("Understanding the request with Qwen...")
+                st.write("Understanding the request...")
                 plan = parse_request(request)
                 if not plan.items:
-                    raise ValueError("Qwen did not identify any shopping items")
+                    raise ValueError("I did not identify any shopping items")
                 st.write("Searching real Kroger products...")
                 kroger = KrogerClient()
                 pools = retrieve_candidates(
@@ -86,7 +86,10 @@ if preview_clicked or auto_clicked:
                     limit_per_item=50,
                 )
                 st.write("Checking constraints and choosing the first suitable products...")
-                draft = construct_basket(plan, pools)
+                draft = optimize_basket(
+                    plan=plan,
+                    pools=pools,
+                )
                 result = {
                     "plan": plan,
                     "pools": pools,
@@ -107,7 +110,7 @@ if preview_clicked or auto_clicked:
                     else:
                         # Exactly one write per explicit click. Streamlit reruns
                         # for display/settings do not execute this branch again.
-                        payload = to_kroger_cart_items(draft, modality)
+                        payload = to_cart_items(draft, modality)
                         st.write("Submitting selected products to your connected Kroger cart...")
                         try:
                             if kroger.add_to_cart(payload):
@@ -149,7 +152,7 @@ if run:
         st.info("Preview only: nothing has been added to your Kroger cart.")
 
     st.subheader("Your best picks")
-    selected = {line.item_index: line for line in draft.lines}
+    selected = {option.item_index: option for option in draft.options}
     for i, (item, pool) in enumerate(zip(plan.items, pools)):
         line = selected.get(i)
         with st.container(border=True):
@@ -168,7 +171,12 @@ if run:
                 st.markdown(f"#### {item.name}")
                 st.markdown(f"**{product.get('description') or 'Unnamed product'}**")
                 st.caption(f"{product.get('brand') or 'Kroger product'} · {product.get('size') or 'Size unspecified'} · UPC {product.get('upc')}")
-                st.markdown(f"**${line.price_each:.2f}** × {line.quantity} = **${line.line_total:.2f}**")
+                st.markdown(
+                    f"**${line.price_each:.2f}** × {line.packages} "
+                    f"= **${line.total_price:.2f}**"
+                )
+
+                st.caption(line.reason)
                 if item.quantity is None:
                     st.caption("Assumed 1 sellable package because no quantity was specified.")
                 if "gluten" in (product.get("description") or "").lower():
@@ -185,8 +193,8 @@ if run:
             st.warning(issue)
         st.caption("For allergies or complex unit conversions, check the product details before ordering.")
 
-    if plan.budget is not None and not draft.within_budget:
+    if plan.budget is not None and draft.subtotal > plan.budget:
         st.error("The estimated basket is over budget and was not submitted.")
     st.caption("Subtotal is an estimate using Kroger's regular prices. Taxes, promotions, delivery fees and final cart availability can differ.")
-    with st.expander("Parsed Qwen shopping plan"):
+    with st.expander("Parsed shopping plan"):
         st.json(plan.model_dump())
