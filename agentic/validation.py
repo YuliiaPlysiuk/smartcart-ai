@@ -47,13 +47,20 @@ def _texts(value: Any) -> list[str]:
 
 
 def _ingredient_texts(product: dict) -> list[str]:
+    """Extract ingredient statements without confusing other metadata with ingredients."""
     raw = product.get("raw") if isinstance(product.get("raw"), dict) else {}
     fields = ("ingredients", "ingredientStatement", "ingredientStatements", "ingredientsDescription")
-    found = [text for key in fields for text in _texts(raw.get(key))]
+    parents = [raw]
+    for key in ("nutritionInformation", "nutrition", "productInformation"):
+        if isinstance(raw.get(key), dict):
+            parents.append(raw[key])
     for item in raw.get("items") or []:
-        if isinstance(item, dict):
-            found.extend(text for key in fields for text in _texts(item.get(key)))
-    return found
+        if not isinstance(item, dict):
+            continue
+        parents.append(item)
+        if isinstance(item.get("nutritionInformation"), dict):
+            parents.append(item["nutritionInformation"])
+    return [text for parent in parents for key in fields for text in _texts(parent.get(key))]
 
 
 def _allergen_text_evidence(text: str, pattern: str) -> tuple[bool, bool]:
@@ -315,6 +322,138 @@ def _allergy_targets(requirements: dict, request: str) -> set[str]:
     return terms
 
 
+
+# Dietary checks operate on the *food*, not a blanket label requirement.
+# A plain apple is inherently plant food; an unlabeled packaged sauce is not
+# independently verified vegan/dairy-free/gluten-free merely by its title.
+_PLAIN_PLANTS = re.compile(
+    r"\b(?:bananas?|apples?|pears?|oranges?|lemons?|limes?|grapes?|"
+    r"strawberries|blueberries|raspberries|tomatoes|tomato|cucumbers?|"
+    r"carrots?|celery|lettuce|romaine|spinach|broccoli|cauliflower|"
+    r"potatoes|avocados?|peppers?|zucchini|onions?|garlic|cilantro|"
+    r"parsley|cabbage|mushrooms?)\b", re.I
+)
+_NOT_PLAIN = re.compile(
+    r"\b(?:flavored|flavour|seasoned|marinated|breaded|stuffed|dipped|"
+    r"coated|candied|frosted|filled|sauce|soup|meal|kit|dip|candy|"
+    r"pie|cake|cookies?|snacks?|chips|smoothie|juice|ice cream|"
+    r"yogurt|pudding|salad dressing|mix|with|chocolate)\b", re.I
+)
+_ANIMAL_INGREDIENTS = re.compile(
+    r"\b(?:milk|dairy|whey|casein|lactose|butter|cream|cheese|eggs?|"
+    r"honey|gelatin|lard|beef|pork|chicken|turkey|fish|shrimp|"
+    r"anchovy|anchovies|carmine|shellac|tallow)\b", re.I
+)
+_GLUTEN_INGREDIENTS = re.compile(
+    r"\b(?:wheat|barley|rye|semolina|spelt|triticale|malt extract|"
+    r"malt flour)\b", re.I
+)
+
+
+def _plain_whole_produce(product: dict) -> bool:
+    title = str(product.get("description") or "")
+    if _NOT_PLAIN.search(title) or not _PLAIN_PLANTS.search(title):
+        return False
+    categories = " ".join(map(str, product.get("categories") or [])).lower()
+    # Where available, department must agree; otherwise require simple title.
+    if categories and not any(x in categories for x in ("produce", "fruit", "vegetable")):
+        return False
+    # Avoid interpreting an unknown compound name as unprocessed produce.
+    return len(title.split()) <= 8
+
+
+def _plain_dry_rice(product: dict) -> bool:
+    title = str(product.get("description") or "")
+    return (bool(re.search(r"\b(?:plain|white|brown|jasmine|basmati|long grain|short grain)\s+rice\b", title, re.I))
+            and not _NOT_PLAIN.search(title)
+            and not re.search(r"\b(?:rice cakes?|rice crackers?|rice pudding|rice cereal|ready[- ]to[- ]eat)\b", title, re.I)
+            and len(title.split()) <= 9)
+
+
+def _plain_plant_staple(product: dict) -> bool:
+    """Recognize a short list of minimally processed plant staples.
+
+    A title heuristic is not a certification. This is for ordinary dietary
+    preferences; declared medical allergies still use independent checks.
+    """
+    title = str(product.get("description") or "")
+    if _NOT_PLAIN.search(title) or re.search(
+            r"\b(?:chicken|beef|bacon|ham|pork|fish|cheese|butter|yogurt|cream)\b",
+            title, re.I):
+        return False
+    if len(title.split()) > 10:
+        return False
+    return bool(re.search(
+        r"\b(?:extra virgin olive oil|pure olive oil|olive oil|"
+        r"canola oil|vegetable oil|"
+        r"(?:dry|dried|uncooked) (?:red |green |brown )?lentils|"
+        r"(?:dry|dried|uncooked) (?:black |pinto |kidney |navy |garbanzo )?beans)\b",
+        title, re.I,
+    ))
+
+
+def _dietary_problem(product: dict, label: str, *, medical_gluten: bool = False) -> str | None:
+    """Return a reason if a product cannot meet a stated dietary requirement.
+
+    Strict where evidence is necessary, but don't require every whole fruit or
+    vegetable to advertise a dietary label. The return value is evidence-based,
+    not a certification that a packaged product is allergen-safe.
+    """
+    title = str(product.get("description") or "")
+    ingredients = " ".join(_ingredient_texts(product))
+    claimed = " ".join([title, " ".join(map(str, product.get("categories") or [])),
+                        str(product.get("allergens_description") or "")]).lower()
+    plain_produce = _plain_whole_produce(product)
+    plain_rice = _plain_dry_rice(product)
+    plain_staple = _plain_plant_staple(product)
+
+    if label == "vegan":
+        # Titles can reveal animal ingredients even when full ingredients are absent.
+        explicit_vegan = bool(re.search(r"\b(?:vegan|certified vegan)\b", claimed))
+        if _ANIMAL_INGREDIENTS.search(ingredients):
+            return "ingredient statement reports animal-derived ingredients"
+        if (re.search(r"\b(?:beef|pork|chicken|turkey|fish|shrimp|egg|honey|"
+                      r"cheese|butter|yogurt|gelatin|lard)\b", title, re.I)
+                and not explicit_vegan):
+            return "product title indicates animal-derived food"
+        if explicit_vegan:
+            return None
+        if plain_produce or plain_rice or plain_staple:
+            return None
+        if ingredients and not re.search(r"\b(?:natural flavors?|enzymes?|mono(?:-| )?diglycerides?)\b", ingredients, re.I):
+            # Available ingredients provide evidence, though not certification.
+            return None
+        return "vegan suitability lacks adequate product evidence"
+
+    if label == "dairy-free":
+        dairy_claim = bool(re.search(r"\b(?:dairy[ -]?free|non[ -]?dairy|milk[ -]?free|vegan)\b", claimed))
+        if _reported_conflict(product, ALLERGENS["milk"]) or re.search(
+                r"\b(?:cheese|butter|ghee|yogurt|lactose|milkfat|cream cheese)\b", ingredients, re.I):
+            return "product reports milk/dairy ingredients"
+        if (re.search(r"\b(?:cheese|butter|yogurt|cream cheese)\b", title, re.I)
+                and not dairy_claim):
+            return "product title indicates dairy"
+        if re.search(r"\b(?:dairy[ -]?free|non[ -]?dairy|milk[ -]?free|vegan)\b", claimed):
+            return None
+        if _free_from_claim(product, ALLERGENS["milk"]) or plain_produce or plain_rice or plain_staple:
+            return None
+        if ingredients:
+            return None
+        return "dairy-free suitability lacks ingredient or label evidence"
+
+    if label == "gluten-free":
+        if _GLUTEN_INGREDIENTS.search(ingredients):
+            return "ingredient statement reports a gluten-source grain"
+        if re.search(r"\bgluten[ -]?free\b", claimed):
+            return None
+        if plain_produce or re.search(r"\b(?:pure |extra virgin )?olive oil\b", title, re.I):
+            return None
+        if not medical_gluten and (plain_rice or plain_staple):
+            return None
+        return "gluten-free status not established for this packaged product"
+    return None
+
+
 def validate_proposal(proposal: dict, requirements: dict | None, registry: dict,
                       request: str, modality="PICKUP") -> dict:
     blocks: list[str] = []
@@ -448,16 +587,25 @@ def validate_proposal(proposal: dict, requirements: dict | None, registry: dict,
                     "not independently verified for allergy safety"
                 )
 
-        # A dietary requirement cannot be satisfied by silence in catalog data.
-        searchable = " ".join([name, categories, str(product.get("allergens_description") or "")]).lower()
+        # Whole produce need not carry a marketing claim such as "vegan".
+        # Processed items still need adequate ingredient/label evidence.
+        requested_text = dietary + " " + request.lower()
         dietary_checks = {
-            "gluten-free": (r"\bgluten[ -]?free\b", r"\bgluten[ -]?free\b"),
-            "dairy-free": (r"\b(?:dairy[ -]?free|non[ -]?dairy)\b", r"\b(?:dairy[ -]?free|non[ -]?dairy|vegan)\b"),
-            "vegan": (r"\bvegan\b", r"\b(?:vegan|certified vegan)\b"),
+            "gluten-free": r"\bgluten[ -]?free\b",
+            "dairy-free": r"\b(?:dairy[ -]?free|non[ -]?dairy|no dairy|without dairy)\b",
+            "vegan": r"\bvegan\b",
         }
-        for label, (requested_rx, claim_rx) in dietary_checks.items():
-            if re.search(requested_rx, dietary + " " + request.lower()) and not re.search(claim_rx, searchable):
-                blocks.append(f"Line {index}: {label} requirement not supported by available product label")
+        for label, requested_rx in dietary_checks.items():
+            if re.search(requested_rx, requested_text):
+                if (_plain_whole_produce(product) or _plain_dry_rice(product)
+                        or _plain_plant_staple(product)):
+                    notes.append(f"Line {index}: plain plant food inferred from title; product ingredients/certifications not independently verified")
+                problem = _dietary_problem(
+                    product, label,
+                    medical_gluten=bool(re.search(r"\bceliac\b", requested_text)),
+                )
+                if problem:
+                    blocks.append(f"Line {index}: {label}: {problem}")
 
         if no_fridge:
             temperature = str(product.get("temperature") or "").lower()

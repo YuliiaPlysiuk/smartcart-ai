@@ -123,6 +123,18 @@ missing attribute as an automatic failure.
 Never override explicit dietary or allergen requirements
 to complete the basket.
 
+FRESH PRODUCE:
+- For bananas and other loose produce, search for
+  individually priced products, count-based packages,
+  bags, or bunches before giving up.
+- When the user specifies an exact count, prefer
+  products with a verifiable count.
+- When quantity is approximate or unspecified,
+  a suitable unit-priced bunch may be selected.
+- Do not invent the number of items in an unlabeled bunch.
+- Treat weight-priced items separately because final
+  costs and cart quantity semantics may be uncertain.
+
 5. COMPARE PRODUCT OPTIONS INTELLIGENTLY
 
 When multiple suitable products exist, compare:
